@@ -1,0 +1,231 @@
+/* Shared animated buttons. Colours follow the site brand: red #F5232D, navy #0b1b3a. */
+
+/* ------------------------------------------------------------------
+   Arrow button (main call-to-action links)
+   From Uiverse.io by gharsh11032000 - https://uiverse.io/gharsh11032000/loud-chicken-53
+   MIT License, Copyright (c) gharsh11032000 (Harsh Gupta)
+   Markup:
+   <a class="ux-arrow-btn"><svg class="ux-arr-2">…</svg><span class="ux-text">Label</span>
+     <span class="ux-circle"></span><svg class="ux-arr-1">…</svg></a>
+------------------------------------------------------------------ */
+.ux-arrow-btn {
+  --ux-accent: #F5232D;      /* outline, text and fill colour */
+  --ux-on-accent: #ffffff;   /* text/arrow colour once filled */
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 16px 36px;
+  border: 4px solid transparent;
+  font-size: 16px;
+  line-height: 1.25;
+  background-color: inherit;
+  border-radius: 100px;
+  font-weight: 600;
+  color: var(--ux-accent);
+  box-shadow: 0 0 0 2px var(--ux-accent);
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+  text-decoration: none;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.ux-arrow-btn svg {
+  position: absolute;
+  width: 24px;
+  fill: var(--ux-accent);
+  z-index: 9;
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.ux-arrow-btn .ux-arr-1 { right: 16px; }
+.ux-arrow-btn .ux-arr-2 { left: -25%; }
+.ux-arrow-btn .ux-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  aspect-ratio: 1;
+  background-color: var(--ux-accent);
+  border-radius: 50%;
+  opacity: 0;
+  z-index: 0;
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.ux-arrow-btn .ux-text {
+  position: relative;
+  z-index: 1;
+  transform: translateX(-12px);
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.ux-arrow-btn:hover,
+.ux-arrow-btn:focus-visible {
+  box-shadow: 0 0 0 12px transparent;
+  color: var(--ux-on-accent);
+  border-radius: 12px;
+}
+.ux-arrow-btn:hover .ux-arr-1,
+.ux-arrow-btn:focus-visible .ux-arr-1 { right: -25%; }
+.ux-arrow-btn:hover .ux-arr-2,
+.ux-arrow-btn:focus-visible .ux-arr-2 { left: 16px; }
+.ux-arrow-btn:hover .ux-text,
+.ux-arrow-btn:focus-visible .ux-text { transform: translateX(12px); }
+.ux-arrow-btn:hover svg,
+.ux-arrow-btn:focus-visible svg { fill: var(--ux-on-accent); }
+.ux-arrow-btn:active {
+  scale: 0.95;
+  box-shadow: 0 0 0 4px var(--ux-accent);
+}
+/* Grows to cover the whole button, however long the label */
+.ux-arrow-btn:hover .ux-circle,
+.ux-arrow-btn:focus-visible .ux-circle {
+  width: max(220px, 120%);
+  opacity: 1;
+}
+
+/* ------------------------------------------------------------------
+   Send button (form submit buttons)
+   From Uiverse.io by adamgiebl - https://uiverse.io/adamgiebl/smart-moth-68
+   MIT License, Copyright (c) adamgiebl (Adam Giebl)
+   Markup:
+   <button class="ux-send-btn"><div class="ux-svg-wrapper-1"><div class="ux-svg-wrapper"><svg>…</svg></div></div>
+     <span>Label</span></button>
+------------------------------------------------------------------ */
+button.ux-send-btn,
+.ux-send-btn {
+  font-family: inherit;
+  font-size: 20px;
+  background: #F5232D;
+  color: white;
+  padding: 0.7em 1em;
+  padding-left: 0.9em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+.ux-send-btn span {
+  display: block;
+  margin-left: 0.3em;
+  transition: all 0.3s ease-in-out;
+}
+.ux-send-btn svg {
+  display: block;
+  transform-origin: center center;
+  transition: transform 0.3s ease-in-out;
+}
+.ux-send-btn:hover .ux-svg-wrapper {
+  animation: ux-fly-1 0.6s ease-in-out infinite alternate;
+}
+.ux-send-btn:hover svg {
+  transform: translateX(1.2em) rotate(45deg) scale(1.1);
+}
+.ux-send-btn:hover span {
+  transform: translateX(5em);
+}
+.ux-send-btn:active {
+  transform: scale(0.95);
+}
+.ux-send-btn:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+@keyframes ux-fly-1 {
+  from { transform: translateY(0.1em); }
+  to { transform: translateY(-0.1em); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ux-send-btn:hover .ux-svg-wrapper { animation: none; }
+}
+
+/* ------------------------------------------------------------------
+   Stripe button (secondary buttons next to the arrow buttons)
+   From Uiverse.io by doniaskima - https://uiverse.io/doniaskima/nervous-wombat-2
+   MIT License, Copyright (c) doniaskima (doniaskima)
+   Original colours replaced with the site brand. On hover, striped panels slide in
+   from the top and bottom and interlock to fill the button.
+   Markup: <a class="ux-stripe-btn"><span>Label</span></a>
+   Add "ux-stripe-btn--dark" when it sits on a navy background.
+------------------------------------------------------------------ */
+.ux-stripe-btn {
+  --ux-bg: #0b1b3a;      /* resting fill */
+  --ux-ring: #0b1b3a;    /* 2px border */
+  --ux-fill: #F5232D;    /* stripe colour */
+  --ux-text: #ffffff;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background-color: var(--ux-bg);
+  color: var(--ux-text);
+  border: 2px solid var(--ux-ring);
+  border-radius: 99rem;
+  overflow: hidden;
+  -webkit-mask-image: -webkit-radial-gradient(#000, #fff);
+  padding: 1.1rem 3rem; /* original 0.8rem; taller to line up with .ux-arrow-btn */
+  margin: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 900;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.ux-stripe-btn > span {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.ux-stripe-btn::before,
+.ux-stripe-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  transform: translateY(var(--progress, 100%));
+  transition: transform 0.2s ease;
+  background: linear-gradient(90deg, var(--ux-fill) 25%, transparent 0, transparent 50%, var(--ux-fill) 0, var(--ux-fill) 75%, transparent 0);
+}
+.ux-stripe-btn::after {
+  --progress: -100%;
+  background: linear-gradient(90deg, transparent 0, transparent 25%, var(--ux-fill) 0, var(--ux-fill) 50%, transparent 0, transparent 75%, var(--ux-fill) 0);
+}
+.ux-stripe-btn:hover::before,
+.ux-stripe-btn:hover::after,
+.ux-stripe-btn:focus-visible::before,
+.ux-stripe-btn:focus-visible::after {
+  --progress: 0;
+}
+.ux-stripe-btn:hover,
+.ux-stripe-btn:focus-visible { --ux-ring: var(--ux-fill); }
+.ux-stripe-btn--dark {
+  --ux-bg: rgba(255, 255, 255, 0.06);
+  --ux-ring: rgba(255, 255, 255, 0.3);
+}
+/* Element-qualified so Tailwind's button reset and the legal pages' link colour can't override it.
+   Only reads the variables, so the --dark / --outline / --active variants still work. */
+a.ux-stripe-btn,
+button.ux-stripe-btn { background-color: var(--ux-bg); color: var(--ux-text); font-weight: 900; }
+a.ux-stripe-btn:hover { text-decoration: none; }
+/* Outline style for light backgrounds */
+.ux-stripe-btn--outline { --ux-bg: transparent; --ux-ring: rgba(11, 27, 58, 0.25); --ux-text: #0b1b3a; }
+.ux-stripe-btn--outline:hover,
+.ux-stripe-btn--outline:focus-visible { --ux-text: #ffffff; }
+/* Compact size (filter chips) */
+.ux-stripe-btn--sm { padding: 0.6rem 1.5rem; font-size: 0.75rem; }
+/* Selected state (active filter) */
+.ux-stripe-btn--active { --ux-bg: #F5232D; --ux-ring: #F5232D; }

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Uthira Corp Private Limited</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' },
+  keyframes: { floatSlow: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } } },
+  animation: { 'float-slow': 'floatSlow 4s ease-in-out infinite' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .form-field{transition:border-color .2s,box-shadow .2s,background .2s}
+  .form-field:focus{outline:none;border-color:#F5232D;background:#fff;box-shadow:0 0 0 3px rgba(245,35,45,.12)}
+  .faq-item.open{background:#fff;box-shadow:0 12px 28px rgba(11,27,58,.08)}
+  .faq-item.open .faq-icon{transform:rotate(45deg)}
+  .card-hover{transition:background-color .3s,border-color .3s,box-shadow .3s,transform .3s}
+  .card-hover:hover{box-shadow:0 18px 36px rgba(11,27,58,.14);transform:translateY(-4px)}
+  /* From Uiverse.io by eslam-hany - https://uiverse.io/eslam-hany/nasty-zebra-54
+     MIT License, Copyright (c) eslam-hany (Eslam Hany)
+     Adapted: corner shapes in brand red that grow to fill the card on hover; card content stays on top. */
+  .corner-card{position:relative;isolation:isolate;overflow:hidden;cursor:pointer}
+  .corner-card::before,.corner-card::after{position:absolute;content:"";width:20%;height:20%;z-index:-1;background-color:rgba(245,35,45,.12);transition:all .5s}
+  .corner-card::before{top:0;right:0;border-radius:0 1rem 0 100%}
+  .corner-card::after{bottom:0;left:0;border-radius:0 100% 0 1rem}
+  @media (min-width:1024px) and (hover:hover){
+    .corner-card:hover::before,.corner-card:hover::after{width:100%;height:100%;border-radius:1rem;background-color:#F5232D;transition:all .5s}
+  }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/header.js"></script>
+
+<!-- HERO -->
+<section id="home" class="relative isolate overflow-hidden bg-[#fffafa] bg-cover bg-center" style="background-image:url('./assets/heroimg.png');">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-[#fffafa]/85 via-[#fffafa]/75 to-[#fffafa]/60"></div>
+  <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28 lg:px-8 lg:py-32">
+    <div class="mx-auto max-w-3xl text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D] sm:text-sm">Uthira Corp Private Limited</p>
+      <h1 class="mt-5 text-[clamp(1.5rem,8vw,2rem)] font-bold leading-tight text-[#0b1b3a] sm:text-5xl lg:text-6xl"><span class="block whitespace-nowrap">Integrated industries.</span><span class="block whitespace-nowrap text-[#F5232D]">One Corp standard.</span></h1>
+      <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#0b1b3a]/80 sm:text-lg">Turnkey civil construction, hospital and pharmacy services, metal scrap and industrial trading, and performance digital marketing.</p>
+      <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row sm:items-center">
+        <a href="#business" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Explore our businesses</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+        <a href="#contact" class="ux-stripe-btn"><span>Contact us</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS (no border) -->
+<section class="bg-white py-8 md:py-12">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div id="metrics" class="reveal grid grid-cols-2 gap-y-6 rounded-2xl bg-[#fffafa] py-6 sm:gap-y-10 sm:py-10 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="overflow-x-clip bg-white py-10 md:py-16">
+  <div class="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
+    <div id="about-img" class="flex flex-col lg:col-span-6">
+      <img src="./assets/heroabout.png" alt="Uthira Corp construction and operations" class="h-auto w-full rounded-2xl object-contain shadow-sm" />
+    </div>
+    <div id="about-copy" class="lg:col-span-6">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Building a Better Tomorrow</p>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-4xl">Quality, Testing &amp; Sustainable Growth</h2>
+      <p class="mt-5 leading-relaxed">Uthira Corp Private Limited is a diversified enterprise committed to building a better tomorrow across India&rsquo;s growth sectors. Every division pairs strict quality testing and operational discipline with long-term industrial growth.</p>
+      <ul class="mt-6 space-y-3.5 text-sm font-medium sm:text-base">
+        <li class="flex items-center gap-3"><i data-lucide="award" class="h-5 w-5 shrink-0 text-[#F5232D]"></i><span>Building a better tomorrow through reliable infrastructure &amp; care</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="flask-conical" class="h-5 w-5 shrink-0 text-[#F5232D]"></i><span>Rigorous quality testing and conductivity checks</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="trending-up" class="h-5 w-5 shrink-0 text-[#F5232D]"></i><span>Disciplined growth centered in Bengaluru</span></li>
+      </ul>
+      <a href="about.html" class="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-[#0b1b3a] transition-colors hover:text-[#F5232D]"><span>More about us</span><i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESSES (tabs) -->
+<section id="business" class="bg-[#fffafa] py-10 md:py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">What we do</p>
+        <h2 data-split class="mt-3 text-3xl font-bold text-[#0b1b3a] md:text-4xl">Our Businesses</h2>
+      </div>
+      <a href="business.html" class="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1b3a] transition hover:text-[#F5232D]"><span>View all</span><i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+    </div>
+    <div class="reveal overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5">
+      <div id="tabs" role="tablist" aria-label="Our businesses" class="flex flex-wrap bg-[#0b1b3a]"></div>
+      <div id="panels" class="p-6 md:p-10 lg:p-12"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SYNERGY -->
+<section id="synergy" class="bg-[#0b1b3a] py-10 text-white md:py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#F5232D]">Vertical Synergy</p>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight lg:text-[35px]">One Integrated Industrial Value Chain</h2>
+      <p class="mt-4 text-sm leading-relaxed text-white/85 sm:text-base">Each Uthira division reinforces the next&mdash;from commodity sourcing to turnkey infrastructure, healthcare, and market growth.</p>
+    </div>
+    <div id="synergy-grid" class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="bg-white py-10 md:py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Why Uthira</p>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-3xl lg:text-4xl">Built on trust, tested on every project</h2>
+      <p class="mt-4 text-sm leading-relaxed text-black/75 sm:text-base">Decades of discipline across every division, delivered with one standard of quality.</p>
+    </div>
+    <div id="why-grid" class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3"></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="bg-[#fffafa] py-10 md:py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <p class="text-center text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">How we work</p>
+    <h2 data-split class="mx-auto mt-3 w-full text-center text-3xl font-bold leading-tight text-[#0b1b3a] md:text-3xl lg:text-4xl">From enquiry to delivery in four steps</h2>
+    <div class="relative mt-8 grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 md:gap-8">
+      <div class="absolute left-0 right-0 top-6 hidden h-px bg-black/10 md:block"><div id="process-line" class="h-px w-full origin-left bg-[#F5232D]"></div></div>
+      <div id="steps" class="contents"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- BLOG -->
+<section id="blog" class="bg-[#fffafa] py-10 md:py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col items-center gap-4 text-center">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Insights</p>
+        <h2 data-split class="mt-3 text-3xl font-bold text-[#0b1b3a] md:text-4xl">Latest from our Blog</h2>
+      </div>
+      <a href="blog.html" class="group mx-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1b3a] transition hover:text-[#F5232D]"><span>All articles</span><i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+    </div>
+    <div id="blog-grid" class="mt-8 grid gap-6 md:mt-8 md:grid-cols-3"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="bg-white py-10 md:py-16">
+  <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">FAQ</p>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-4xl">Frequently asked questions</h2>
+      <p class="mt-4 text-sm leading-relaxed text-black/70">Can&rsquo;t find your answer? Our Corp desk replies within one working day.</p>
+    </div>
+    <div id="faq-list" class="mx-auto mt-8 max-w-4xl space-y-3 text-left"></div>
+    <a href="#contact" class="ux-arrow-btn mx-auto mt-8"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Ask a question</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-[#fffafa] py-10 md:py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#F5232D]">Corp Desk</p>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-4xl">Connect with a Division Lead</h2>
+      <p class="mt-4 text-sm leading-relaxed text-black/70 sm:text-base">Submit a project tender, trade enquiry, hospital partnership request, or digital marketing brief.</p>
+    </div>
+
+    <div class="reveal mt-8 grid overflow-hidden rounded-3xl bg-white shadow-xl ring-1 ring-black/5 lg:grid-cols-12">
+      <!-- Details panel -->
+      <div class="relative isolate overflow-hidden bg-[#0b1b3a] p-8 text-white lg:col-span-5 lg:p-10">
+        <div class="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-[#F5232D]/30 blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-16 -z-10 h-56 w-56 rounded-full bg-[#F5232D]/15 blur-3xl"></div>
+        <h3 class="text-xl font-bold">Contact details</h3>
+        <p class="mt-2 text-sm text-white/70">We reply within one working day.</p>
+        <ul class="mt-8 space-y-6">
+          <li class="flex items-start gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F5232D]"><i data-lucide="map-pin" class="h-5 w-5"></i></span><div><p class="text-xs font-semibold uppercase tracking-widest text-white/60">Registered Headquarters</p><p class="mt-1 text-sm font-medium">Bengaluru, Karnataka, India</p></div></li>
+          <li class="flex items-start gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F5232D]"><i data-lucide="phone-call" class="h-5 w-5"></i></span><div><p class="text-xs font-semibold uppercase tracking-widest text-white/60">Corp Switchboard</p><a href="tel:+919916304010" class="mt-1 block text-sm font-medium transition hover:text-[#F5232D]">+91 99163 04010</a><p class="mt-0.5 text-xs text-white/60">Mon&ndash;Sat, 09:00&ndash;18:30 IST</p></div></li>
+          <li class="flex items-start gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F5232D]"><i data-lucide="mail" class="h-5 w-5"></i></span><div><p class="text-xs font-semibold uppercase tracking-widest text-white/60">Central Procurement &amp; Desk</p><a href="mailto:uthiracorpvt@gmail.com" class="mt-1 block break-all text-sm font-medium transition hover:text-[#F5232D]">uthiracorpvt@gmail.com</a></div></li>
+        </ul>
+      </div>
+      <!-- Form -->
+      <div class="p-6 sm:p-8 lg:col-span-7 lg:p-10">
+        <h3 class="text-xl font-bold text-[#0b1b3a]">Send us your requirement</h3>
+        <form action="#" method="POST" id="inquiry-form" class="mt-6 space-y-5"></form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const $ = (s) => document.querySelector(s);
+  const html = (sel, arr, fn) => { const el = $(sel); if (el) el.innerHTML = arr.map(fn).join(''); };
+
+  /* ---------- DATA ---------- */
+  const metrics = [
+    ['38', 0, 'Years of excellence', '+'], ['1989', 1, 'Track record since 1989', ''],
+    ['120', 0, 'Active B2B & healthcare clients', '+'], ['250', 0, 'NABH multi-specialty hospital', 'Beds']
+  ];
+  const biz = [
+    { id: 'construction', icon: 'hard-hat', tab: 'Construction', img: 'civilconstruction.png', kick: 'UTHIRA INFRA & EPC • 4.2M SQ.FT DELIVERED', title: 'Civil, Commercial & Industrial Construction', desc: 'Turnkey engineering, procurement, and construction (EPC) for industrial plants, healthcare campuses, commercial towers, and public infrastructure.', f: [['Turnkey Industrial EPC', 'Pre-engineered steel structures & factory floors'], ['Commercial & Institutional', 'Hospitals, office complexes & green-certified builds']], cta: 'Request Construction Bid' },
+    { id: 'hospital', icon: 'heart-pulse', tab: 'Hospital', img: 'hospital.png', kick: 'UTHIRA HEALTHCARE • 24/7 MULTI-SPECIALTY CARE', title: 'Hospital & Pharmacy', desc: 'Multi-specialty hospital care, critical care, diagnostics, and pharmacy services for patients, families, and Corp health partners.', f: [['Critical Care & Diagnostics', 'Advanced ICU, emergency trauma & precision imaging'], ['Retail & Corp Pharmacy', '24/7 medicine dispensing & employee wellness programs']], cta: 'Explore Healthcare Services' },
+    { id: 'trading', icon: 'boxes', tab: 'Trading', img: 'metalscrap.png', kick: 'UTHIRA METALS & COMMODITIES • PAN-INDIA SUPPLY', title: 'Metal Scrap & Industrial Trading', desc: 'Metal scrap buying and selling, industrial material sourcing, and bulk trade contracts across India with transparent grading and logistics.', f: [['Ferrous & Non-Ferrous Scrap', 'Certified sorting, weighing & yard-to-mill recovery'], ['Bulk Industrial Contracts', 'Reliable raw material procurement for manufacturers']], cta: 'Request Trade Quote' },
+    { id: 'marketing', icon: 'trending-up', tab: 'Digital Marketing', img: 'digitalmarketing.png', kick: 'UTHIRA DIGITAL • B2B & HEALTHCARE GROWTH', title: 'Performance Digital Marketing', desc: 'Full-funnel demand generation, enterprise SEO, paid media, and conversion architecture for healthcare groups and manufacturers.', f: [['Enterprise SEO & Paid Media', 'High-intent lead pipelines across search & social'], ['Conversion Architecture', 'Landing page optimization, analytics & CRM attribution']], cta: 'Book Growth Audit' }
+  ];
+  const synergy = [
+    ['boxes', 'Global Trading', 'Sources non-ferrous metals, structural steel, and polymers at LME-indexed rates.'],
+    ['hard-hat', 'Construction & EPC', 'Delivers factories, commercial towers, and medical campuses on turnkey schedules.'],
+    ['heart-pulse', 'Multi-Specialty Care', 'Operates a 250-bed NABH hospital and industrial occupational health programs.'],
+    ['trending-up', 'Digital Marketing', 'Scales B2B demand, enterprise SEO, and export pipeline for partner brands.']
+  ];
+  const why = [
+    ['shield-check', 'Quality Certified', 'In-house testing, NABH protocols and structural QA on every site.'],
+    ['layers', 'Integrated Value Chain', 'Our divisions supply and support each other, cutting lead times and cost.'],
+    ['clock', 'On-Time Delivery', 'Clear schedules, transparent reporting and dedicated project leads.'],
+    ['map-pinned', 'Pan-India Reach', 'Based in Bengaluru, serving clients and suppliers across the country.'],
+    ['users', 'Single Point of Contact', 'One director per division, so your request never gets lost.'],
+    ['leaf', 'Sustainable Growth', 'Green-certified builds, scrap recycling and responsible sourcing.']
+  ];
+  const steps = [['Enquiry', 'Share your requirement through the Corp desk.'], ['Assessment', 'The division lead reviews scope, specs and timelines.'], ['Proposal', 'You receive a transparent quote and delivery plan.'], ['Delivery', 'Execution with quality checks and regular reporting.']];
+  const outcomes = [
+    ['heart-pulse', 'Uthira Healthcare', 'Regional Tertiary Care & Corp Tie-Ups', 'Cashless occupational health and 24/7 trauma coverage for 45+ industrial employers.', '38,400+', 'Annual patient visits'],
+    ['trending-up', 'Uthira Digital', 'Enterprise B2B Pipeline Growth', 'Full-funnel search and LinkedIn ABM campaigns for manufacturing and healthcare groups.', '3.4x', 'Qualified tender leads']
+  ];
+  const blog = [
+    ['civilconstruction.png', 'Construction', 'Dec 2026', 'Why pre-engineered steel is winning industrial projects', 'Faster timelines, lower cost and flexible expansion for modern factories.'],
+    ['hospital.png', 'Healthcare', 'Nov 2026', 'Occupational health programs every employer should run', 'How cashless tie-ups keep teams healthy and projects on schedule.'],
+    ['digitalmarketing.png', 'Digital Marketing', 'Oct 2026', 'How B2B brands can turn digital marketing into qualified leads', 'A practical guide to SEO, paid media, and LinkedIn campaigns that drive measurable growth.']
+  ];
+  const faqs = [
+    ['Which industries does Uthira Corp operate in?', 'We operate in civil and industrial construction, hospital and pharmacy services, metal scrap and industrial trading, and performance digital marketing.'],
+    ['How do I request a construction bid or trade quote?', 'Use the Corp inquiry form below or the quote page. Select the division and share your scope; the division lead will respond with next steps.'],
+    ['Do you offer Corp tie-ups for hospital services?', 'Yes. We offer cashless occupational health, trauma coverage and employee wellness programs for industrial employers.'],
+    ['Where are you located and what are your working hours?', 'Our registered headquarters is in Bengaluru, Karnataka. The Corp switchboard is open Monday to Saturday, 09:00 to 18:30 IST.'],
+    ['Can one project use more than one division?', 'Absolutely. Many clients combine construction, material supply and marketing under a single point of accountability.']
+  ];
+  const fields = [
+    ['full-name', 'Full Name', 'user', 'text', 'e.g. Karthik Subramanian', 1], ['company', 'Company / Organization', 'building-2', 'text', 'e.g. Southern Grid Infra Ltd.', 0],
+    ['work-email', 'Work Email', 'mail', 'email', 'procurement@company.com', 1]
+  ];
+  const fcls = 'form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-3.5 text-sm text-black placeholder:text-black/45';
+  const ico = (n, extra = 'top-1/2 -translate-y-1/2') => `<i data-lucide="${n}" class="pointer-events-none absolute left-3.5 ${extra} h-4 w-4 text-[#F5232D]"></i>`;
+  const inp = (f) => `<div><label for="${f[0]}" class="block text-xs font-bold text-[#0b1b3a]">${f[1]}</label><div class="relative mt-2">${ico(f[2])}<input type="${f[3]}" id="${f[0]}" name="${f[0]}" placeholder="${f[4]}" ${f[5] ? 'required' : ''} class="${fcls}" /></div></div>`;
+
+  /* ---------- RENDER ---------- */
+  html('#metrics', metrics, (m) => `<div class="px-2 text-center sm:px-6"><p class="flex min-h-9 items-baseline justify-center gap-1 whitespace-nowrap text-3xl font-bold text-[#0b1b3a] sm:min-h-[3rem] sm:text-5xl"><span data-count="${m[0]}" ${m[1] ? 'data-plain="1"' : ''}>0</span>${m[3] ? `<span class="text-xl sm:text-3xl">${m[3]}</span>` : ''}</p><div class="mx-auto mt-2 h-1 w-10 bg-[#F5232D]"></div><p class="mt-2 text-sm font-medium">${m[2]}</p></div>`);
+
+  html('#tabs', biz, (b, i) => `<button type="button" role="tab" aria-selected="${i === 0}" data-tab="${b.id}" class="business-tab flex flex-1 items-center justify-center gap-2 whitespace-nowrap border-b-4 px-4 py-4 text-sm transition ${i === 0 ? 'border-[#F5232D] bg-white font-semibold text-[#0b1b3a]' : 'border-transparent font-medium text-white hover:bg-white/10'}"><i data-lucide="${b.icon}" class="h-4 w-4 text-[#F5232D]"></i><span>${b.tab}</span></button>`);
+  html('#panels', biz, (b, i) => `<div data-panel="${b.id}" class="business-panel ${i ? 'hidden' : 'grid'} items-center gap-8 lg:grid-cols-12 lg:gap-12">
+    <div class="lg:col-span-5"><div class="overflow-hidden rounded-xl"><img src="./assets/${b.img}" alt="${b.title}" class="h-64 w-full object-cover transition duration-500 hover:scale-105 sm:h-80" /></div></div>
+    <div class="lg:col-span-7"><p class="font-mono text-xs font-semibold uppercase tracking-widest text-[#F5232D]">${b.kick}</p>
+    <h3 class="mt-3 text-2xl font-bold leading-tight text-[#0b1b3a] sm:text-3xl lg:text-4xl">${b.title}</h3><p class="mt-4 leading-relaxed">${b.desc}</p>
+    <div class="mt-6 grid gap-6 border-y border-black/10 py-5 sm:grid-cols-2">${b.f.map((f) => `<div class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-[#F5232D]"></i><div><h4 class="text-sm font-bold text-[#0b1b3a]">${f[0]}</h4><p class="mt-1 text-xs leading-relaxed">${f[1]}</p></div></div>`).join('')}</div>
+    <a href="quote.html" class="ux-arrow-btn mt-7"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">${b.cta}</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a></div></div>`);
+
+  html('#synergy-grid', synergy, (s, i) => `<div class="stagger-card card-hover relative flex flex-col items-center rounded-xl border border-white/20 bg-white/[0.03] p-6 text-center hover:border-[#F5232D] hover:bg-white/[0.06]"><span class="absolute right-5 top-5 font-mono text-xs text-white/40">0${i + 1}</span><i data-lucide="${s[0]}" class="h-6 w-6 text-[#F5232D]"></i><h3 class="mt-5 text-base font-bold">${s[1]}</h3><p class="mt-2.5 text-xs leading-relaxed text-white/80">${s[2]}</p></div>`);
+  html('#why-grid', why, (w) => `<div class="stagger-card corner-card card-hover group rounded-2xl border border-[#F5232D] bg-white p-4 text-center shadow-sm ring-1 ring-black/5 sm:p-7"><span class="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D] transition group-hover:bg-[#F5232D] group-hover:text-white lg:group-hover:bg-white lg:group-hover:text-[#F5232D]"><i data-lucide="${w[0]}" class="h-6 w-6"></i></span><h3 class="mt-5 text-base font-bold text-[#0b1b3a] sm:text-lg lg:group-hover:text-white">${w[1]}</h3><p class="mt-2 text-sm leading-relaxed text-black/75 lg:group-hover:text-white">${w[2]}</p></div>`);
+  html('#steps', steps, (s, i) => `<div class="stagger-card relative text-center md:text-left"><span class="relative z-10 mx-auto flex h-12 w-12 items-center justify-center rounded-full ${i === 3 ? 'bg-[#F5232D]' : 'bg-[#0b1b3a]'} font-bold text-white md:mx-0">${i + 1}</span><h3 class="mt-4 font-bold text-[#0b1b3a]">${s[0]}</h3><p class="mt-1.5 text-sm text-black/70">${s[1]}</p></div>`);
+  html('#outcome-cards', outcomes, (o) => `<div class="stagger-card card-hover flex flex-col justify-between gap-6 rounded-2xl bg-[#fffafa] p-7 ring-1 ring-black/5 sm:p-8"><div><div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="${o[0]}" class="h-5 w-5"></i></span><p class="font-mono text-xs font-semibold uppercase tracking-widest text-[#F5232D]">${o[1]}</p></div><h3 class="mt-5 text-xl font-bold text-[#0b1b3a]">${o[2]}</h3><p class="mt-2 text-sm leading-relaxed text-black/70">${o[3]}</p></div><div class="flex items-end justify-between border-t border-black/10 pt-5"><p class="text-4xl font-bold text-[#0b1b3a]">${o[4]}</p><p class="text-xs font-medium text-black/60">${o[5]}</p></div></div>`);
+  html('#blog-grid', blog, (b) => `<article class="stagger-card card-hover group overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5"><div class="overflow-hidden"><img src="./assets/${b[0]}" alt="${b[3]}" class="h-52 w-full object-cover transition duration-700 group-hover:scale-110" /></div><div class="p-6"><div class="flex items-center gap-3 text-xs font-semibold text-black/60"><span class="rounded-full bg-[#F5232D]/10 px-3 py-1 text-[#F5232D]">${b[1]}</span><span class="flex items-center gap-1"><i data-lucide="calendar" class="h-3.5 w-3.5"></i>${b[2]}</span></div><h3 class="mt-4 text-lg font-bold leading-snug text-[#0b1b3a] transition group-hover:text-[#F5232D]">${b[3]}</h3><p class="mt-2 text-sm leading-relaxed text-black/70">${b[4]}</p><a href="blog.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#0b1b3a]">Read more <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></div></article>`);
+  html('#faq-list', faqs, (f) => `<div class="faq-item stagger-card rounded-xl bg-[#fffafa] ring-1 ring-black/5"><button type="button" class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left" aria-expanded="false"><span class="font-semibold text-[#0b1b3a]">${f[0]}</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-[#F5232D] transition-transform duration-300"></i></button><div class="faq-panel h-0 overflow-hidden"><p class="px-6 pb-5 text-sm leading-relaxed text-black/75">${f[1]}</p></div></div>`);
+
+  $('#inquiry-form').innerHTML = `
+    <div class="grid gap-5 sm:grid-cols-2">${inp(fields[0])}${inp(fields[1])}</div>
+    <div class="grid gap-5 sm:grid-cols-2">${inp(fields[2])}
+      <div><label for="division" class="block text-xs font-bold text-[#0b1b3a]">Business Division</label><div class="relative mt-2">${ico('briefcase')}
+        <select id="division" name="division" class="${fcls} appearance-none pr-10"><option value="construction">Construction &amp; EPC</option><option value="hospital">Hospital &amp; Pharmacy</option><option value="trading">Metal Scrap &amp; Industrial Trading</option><option value="marketing">Performance Digital Marketing</option></select>
+        <i data-lucide="chevron-down" class="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-black/50"></i></div></div></div>
+    <div><label for="project-scope" class="block text-xs font-bold text-[#0b1b3a]">Project Scope or Requirement</label><div class="relative mt-2">${ico('message-square-text', 'top-3.5')}
+      <textarea id="project-scope" name="project-scope" rows="4" required placeholder="Share tender volume, material requirements, hospital tie-up details, or campaign goals..." class="${fcls}"></textarea></div></div>
+    <div class="flex flex-col justify-between gap-4 pt-2 sm:flex-row sm:items-center"><p class="flex items-center gap-1.5 text-xs text-black/70"><i data-lucide="lock" class="h-3.5 w-3.5 text-[#F5232D]"></i>Routed directly to the selected division director.</p>
+    <button type="submit" class="ux-send-btn"><div class="ux-svg-wrapper-1"><div class="ux-svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" d="M0 0h24v24H0z"></path><path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path></svg></div></div><span>Send Corp Inquiry</span></button></div>`;
+
+  if (window.lucide) lucide.createIcons();
+
+  /* ---------- INTERACTIONS ---------- */
+  const yearEl = document.getElementById('year'); if (yearEl) yearEl.textContent = new Date().getFullYear();
+  const tabs = document.querySelectorAll('.business-tab'), panels = document.querySelectorAll('.business-panel');
+  const on = ['border-[#F5232D]', 'bg-white', 'font-semibold', 'text-[#0b1b3a]'], off = ['border-transparent', 'font-medium', 'text-white', 'hover:bg-white/10'];
+  tabs.forEach((tab) => tab.addEventListener('click', () => {
+    tabs.forEach((t) => { t.setAttribute('aria-selected', 'false'); t.classList.remove(...on); t.classList.add(...off); });
+    tab.setAttribute('aria-selected', 'true'); tab.classList.remove(...off); tab.classList.add(...on);
+    panels.forEach((p) => {
+      const show = p.dataset.panel === tab.dataset.tab; p.classList.toggle('hidden', !show); p.classList.toggle('grid', show);
+      if (show && window.gsap) gsap.fromTo(p, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' });
+    });
+  }));
+
+  const hasGsap = window.gsap && window.ScrollTrigger;
+  const faqAnim = (el, h) => hasGsap ? gsap.to(el, { height: h, duration: 0.35, ease: 'power2.inOut' }) : (el.style.height = h === 0 ? '0px' : 'auto');
+  document.querySelectorAll('.faq-btn').forEach((btn) => btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item'), opening = !item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach((o) => { if (o !== item) { o.classList.remove('open'); o.querySelector('.faq-btn').setAttribute('aria-expanded', 'false'); faqAnim(o.querySelector('.faq-panel'), 0); } });
+    item.classList.toggle('open', opening); btn.setAttribute('aria-expanded', opening); faqAnim(item.querySelector('.faq-panel'), opening ? 'auto' : 0);
+  }));
+
+  /* ---------- GSAP ANIMATIONS ---------- */
+  const fmt = (el, v) => { el.textContent = el.dataset.plain ? Math.round(v) : Math.round(v).toLocaleString('en-IN'); };
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!hasGsap || reduce) {
+    document.querySelectorAll('.reveal,.stagger-card').forEach((e) => { e.style.opacity = 1; e.style.transform = 'none'; });
+    document.querySelectorAll('[data-count]').forEach((e) => fmt(e, +e.dataset.count));
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.from('#home p, #home .mt-10', { y: 24, opacity: 0, duration: 0.8, stagger: 0.15, delay: 0.7, ease: 'power2.out' });
+
+  // About section: image slides in from the left, text slides in from the right (line by line).
+  // Plays when scrolled into view and reverses when scrolled back above it.
+  const aboutCopy = $('#about-copy');
+  const copyParts = [...aboutCopy.children].flatMap((c) => (c.tagName === 'UL' ? [...c.children] : [c]));
+  gsap.timeline({ scrollTrigger: { trigger: '#about', start: 'top 75%', toggleActions: 'play none none reverse' } })
+    .fromTo('#about-img', { x: -120, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.9, ease: 'power3.out' })
+    .fromTo(copyParts, { x: 120, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.7, stagger: 0.1, ease: 'power3.out' }, 0.15);
+
+  gsap.utils.toArray('.reveal').forEach((el) => gsap.fromTo(el, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
+  document.querySelectorAll('[data-count]').forEach((el) => {
+    const o = { v: 0 };
+    gsap.to(o, { v: +el.dataset.count, duration: 2, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 92%', once: true }, onUpdate: () => fmt(el, o.v) });
+  });
+  gsap.set('.stagger-card', { autoAlpha: 0 });
+  ScrollTrigger.batch('.stagger-card', { start: 'top 92%', once: true, onEnter: (els) => gsap.fromTo(els, { y: 40, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.7, stagger: 0.12, ease: 'power2.out' }) });
+  gsap.fromTo('#process-line', { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '#process', start: 'top 70%', end: 'bottom 70%', scrub: true } });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact &mdash; Uthira Corp Private Limited</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .card-hover{transition:box-shadow .3s,transform .3s}
+  .card-hover:hover{box-shadow:0 18px 36px rgba(11,27,58,.14);transform:translateY(-4px)}
+  .form-field{transition:border-color .2s,box-shadow .2s,background .2s}
+  .form-field:focus{outline:none;border-color:#F5232D;background:#fff;box-shadow:0 0 0 3px rgba(245,35,45,.12)}
+  .form-field[aria-invalid="true"]{border-color:#dc2626;background:#fef2f2}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/header.js"></script>
+
+<main id="contact-top">
+
+  <!-- HERO -->
+  <section class="bg-[#0b1b3a] pb-24 pt-12 text-white lg:pb-28 lg:pt-16">
+    <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Contact Uthira Corp</p>
+      <h1 data-split class="mx-auto mt-4 max-w-3xl text-4xl font-bold leading-tight sm:text-5xl">Talk to the right division desk</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Tell us what you need across construction, healthcare, trading, copper wire, or digital marketing. Your message goes to the matching team.</p>
+    </div>
+  </section>
+
+  <!-- QUICK CONTACT CARDS (overlap hero) -->
+  <section class="relative z-10 -mt-16 px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto grid max-w-7xl gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="reveal card-hover rounded-2xl border border-[#F5232D] bg-white p-6 text-center shadow-lg ring-1 ring-black/5">
+        <span class="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="map-pin" class="h-5 w-5"></i></span>
+        <h2 class="mt-4 text-xs font-bold uppercase tracking-wide text-[#0b1b3a]">Visit us</h2>
+        <p class="mt-1.5 text-sm text-black/75">Bengaluru, Karnataka, India</p>
+      </div>
+      <div class="reveal card-hover rounded-2xl border border-[#F5232D] bg-white p-6 text-center shadow-lg ring-1 ring-black/5">
+        <span class="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="phone-call" class="h-5 w-5"></i></span>
+        <h2 class="mt-4 text-xs font-bold uppercase tracking-wide text-[#0b1b3a]">Call us</h2>
+        <a href="tel:+919916304010" class="mt-1.5 block text-sm text-black/75 transition hover:text-[#F5232D]">+91 99163 04010</a>
+      </div>
+      <div class="reveal card-hover rounded-2xl border border-[#F5232D] bg-white p-6 text-center shadow-lg ring-1 ring-black/5">
+        <span class="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="mail" class="h-5 w-5"></i></span>
+        <h2 class="mt-4 text-xs font-bold uppercase tracking-wide text-[#0b1b3a]">Email us</h2>
+        <a href="mailto:uthiracorpvt@gmail.com" class="mt-1.5 block break-all text-sm text-black/75 transition hover:text-[#F5232D]">uthiracorpvt@gmail.com</a>
+      </div>
+      <div class="reveal card-hover rounded-2xl border border-[#F5232D] bg-white p-6 text-center shadow-lg ring-1 ring-black/5">
+        <span class="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="clock" class="h-5 w-5"></i></span>
+        <h2 class="mt-4 text-xs font-bold uppercase tracking-wide text-[#0b1b3a]">Working hours</h2>
+        <p class="mt-1.5 text-sm text-black/75">Mon&ndash;Sat, 09:00am&ndash;07:00pm IST</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM + DETAILS -->
+  <section class="bg-white py-12 lg:py-16">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
+
+      <div class="reveal lg:col-span-7">
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/10 sm:p-8">
+          <h2 class="text-2xl font-bold text-[#0b1b3a]">Send an enquiry</h2>
+          <p class="mt-2 text-sm text-black/70">Fields marked * are required. We reply within one working day.</p>
+
+          <form id="contact-form" class="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2" novalidate>
+            <div>
+              <label for="name" class="block text-sm font-medium text-[#0b1b3a]">Full name *</label>
+              <div class="relative mt-1.5">
+                <i data-lucide="user-round" aria-hidden="true" class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#F5232D]"></i>
+                <input id="name" name="name" type="text" required autocomplete="name" placeholder="e.g. Karthik Subramanian" class="form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-4 text-sm placeholder:text-black/40" />
+              </div>
+            </div>
+            <div>
+              <label for="company" class="block text-sm font-medium text-[#0b1b3a]">Company</label>
+              <div class="relative mt-1.5">
+                <i data-lucide="building-2" aria-hidden="true" class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#F5232D]"></i>
+                <input id="company" name="company" type="text" autocomplete="organization" placeholder="Your organization" class="form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-4 text-sm placeholder:text-black/40" />
+              </div>
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-[#0b1b3a]">Email *</label>
+              <div class="relative mt-1.5">
+                <i data-lucide="mail" aria-hidden="true" class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#F5232D]"></i>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com" class="form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-4 text-sm placeholder:text-black/40" />
+              </div>
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-[#0b1b3a]">Phone</label>
+              <div class="relative mt-1.5">
+                <i data-lucide="phone" aria-hidden="true" class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#F5232D]"></i>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000" class="form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-4 text-sm placeholder:text-black/40" />
+              </div>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="division" class="block text-sm font-medium text-[#0b1b3a]">Division *</label>
+              <div class="relative mt-1.5">
+                <i data-lucide="layers-3" aria-hidden="true" class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#F5232D]"></i>
+                <select id="division" name="division" required class="form-field w-full appearance-none rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-10 text-sm">
+                  <option value="">Select a division</option>
+                  <option>Civil, Commercial &amp; Industrial Construction</option>
+                  <option>Uthira Multi-Specialty Hospital</option>
+                  <option>Industrial &amp; Commodity Trading</option>
+                  <option>Copper Wire Manufacturing</option>
+                  <option>Performance Digital Marketing</option>
+                  <option>General / Other</option>
+                </select>
+                <i data-lucide="chevron-down" aria-hidden="true" class="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-black/50"></i>
+              </div>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="message" class="block text-sm font-medium text-[#0b1b3a]">Message *</label>
+              <div class="relative mt-1.5">
+                <i data-lucide="message-square-text" aria-hidden="true" class="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-[#F5232D]"></i>
+                <textarea id="message" name="message" rows="5" required placeholder="Share your project scope, quantities, timelines or questions..." class="form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-4 text-sm placeholder:text-black/40"></textarea>
+              </div>
+            </div>
+
+            <p id="form-error" class="hidden items-center gap-2 text-sm font-medium text-red-700 sm:col-span-2" role="alert"></p>
+
+            <div class="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+              <p class="text-xs text-black/60">Need a price? <a href="quote.html" class="font-semibold text-[#F5232D] hover:underline">Request a quote</a> instead.</p>
+              <button type="submit" id="submit-btn" class="ux-send-btn"><div class="ux-svg-wrapper-1"><div class="ux-svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" d="M0 0h24v24H0z"></path><path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path></svg></div></div><span>Send Message</span></button>
+            </div>
+          </form>
+
+          <div id="form-success" class="mt-6 hidden rounded-xl bg-green-50 p-6 text-center text-green-900" role="status">
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-green-100 text-green-700"><i data-lucide="check" class="h-6 w-6"></i></span>
+            <p class="mt-3 text-lg font-semibold">Thank you!</p>
+            <p id="success-text" class="mt-1 text-sm">Your message is on its way. The division desk will reply to your email.</p>
+            <button type="button" id="send-another" class="ux-stripe-btn mt-4"><span>Send another message</span></button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="flex flex-col gap-6 lg:col-span-5">
+        <div class="reveal rounded-2xl bg-[#fffafa] p-6 ring-1 ring-black/5 sm:p-7">
+          <h2 class="text-lg font-bold text-[#0b1b3a]">Our locations</h2>
+          <ul class="mt-4 divide-y divide-black/10 text-sm">
+            <li class="flex gap-3 py-4 first:pt-0"><i data-lucide="landmark" class="mt-0.5 h-5 w-5 shrink-0 text-[#F5232D]"></i><div><p class="font-semibold text-[#0b1b3a]">Corporate Office</p><p class="mt-0.5 text-black/70">Corporate governance, EPC engineering, and global trading desk.</p></div></li>
+            <li class="flex gap-3 py-4"><i data-lucide="cpu" class="mt-0.5 h-5 w-5 shrink-0 text-[#F5232D]"></i><div><p class="font-semibold text-[#0b1b3a]">Copper Wire Facility</p><p class="mt-0.5 text-black/70">Copper wire drawing and enameling facility.</p></div></li>
+            <li class="flex gap-3 py-4"><i data-lucide="heart-pulse" class="mt-0.5 h-5 w-5 shrink-0 text-[#F5232D]"></i><div><p class="font-semibold text-[#0b1b3a]">Hospital Campus</p><p class="mt-0.5 text-black/70">250-bed NABH-accredited hospital with 24/7 trauma care.</p></div></li>
+            <li class="flex gap-3 py-4 last:pb-0"><i data-lucide="trending-up" class="mt-0.5 h-5 w-5 shrink-0 text-[#F5232D]"></i><div><p class="font-semibold text-[#0b1b3a]">Bengaluru Studio</p><p class="mt-0.5 text-black/70">Uthira Digital Hub for B2B demand generation and analytics.</p></div></li>
+          </ul>
+        </div>
+
+        <div class="reveal relative isolate overflow-hidden rounded-2xl bg-[#0b1b3a] p-6 text-white sm:p-7">
+          <div class="absolute -right-10 -top-10 -z-10 h-40 w-40 rounded-full bg-[#F5232D]/30 blur-3xl"></div>
+          <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D] text-white"><i data-lucide="siren" class="h-5 w-5"></i></span>
+          <h2 class="mt-4 text-lg font-bold">Medical emergency?</h2>
+          <p class="mt-2 text-sm leading-relaxed text-white/80">The hospital trauma desk runs 24/7. For emergencies, do not use this form. Call the hospital directly.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (window.lucide) lucide.createIcons();
+  const yearEl = document.getElementById('year'); if (yearEl) yearEl.textContent = new Date().getFullYear();
+  /* ---------- FORM ----------
+     Set FORM_ENDPOINT to a form service URL (e.g. Formspree) or your own API to receive messages.
+     While it is empty, the form opens the visitor's email app with the message pre-filled instead. */
+  const FORM_ENDPOINT = '';
+  const TO_EMAIL = 'uthiracorpvt@gmail.com';
+
+  const form = document.getElementById('contact-form'), errorEl = document.getElementById('form-error');
+  const successEl = document.getElementById('form-success'), btn = document.getElementById('submit-btn');
+  const fail = (msg, fields = []) => {
+    errorEl.textContent = msg; errorEl.classList.remove('hidden'); errorEl.classList.add('flex');
+    fields.forEach((f) => f.setAttribute('aria-invalid', 'true')); if (fields[0]) fields[0].focus();
+  };
+  form.addEventListener('input', (e) => e.target.removeAttribute('aria-invalid'));
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    errorEl.classList.add('hidden'); errorEl.classList.remove('flex');
+    form.querySelectorAll('[aria-invalid]').forEach((el) => el.removeAttribute('aria-invalid'));
+    const d = Object.fromEntries(new FormData(form));
+    const missing = ['name', 'email', 'division', 'message'].filter((k) => !String(d[k] || '').trim()).map((k) => form.elements[k]);
+    if (missing.length) return fail('Please fill in your name, email, division, and message.', missing);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return fail('Please enter a valid email address.', [form.elements.email]);
+    if (d.phone && !/^[+()\d\s-]{7,20}$/.test(d.phone)) return fail('Please enter a valid phone number or leave it blank.', [form.elements.phone]);
+
+    btn.disabled = true;
+    try {
+      if (FORM_ENDPOINT) {
+        const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) });
+        if (!res.ok) throw new Error('Request failed');
+      } else {
+        const body = `Name: ${d.name}\nCompany: ${d.company || '-'}\nEmail: ${d.email}\nPhone: ${d.phone || '-'}\nDivision: ${d.division}\n\n${d.message}`;
+        window.location.href = `mailto:${TO_EMAIL}?subject=${encodeURIComponent('Website enquiry: ' + d.division)}&body=${encodeURIComponent(body)}`;
+        document.getElementById('success-text').textContent = 'Your email app should open with the message ready. Press send there to complete your enquiry.';
+      }
+      form.classList.add('hidden'); successEl.classList.remove('hidden');
+      if (window.gsap) gsap.from(successEl, { y: 16, opacity: 0, duration: 0.5 });
+    } catch (err) {
+      fail('Sorry, something went wrong. Please try again or email us directly.');
+    } finally { btn.disabled = false; }
+  });
+  document.getElementById('send-another').addEventListener('click', () => { form.reset(); successEl.classList.add('hidden'); form.classList.remove('hidden'); });
+
+  /* ---------- ANIMATION ---------- */
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!window.gsap || !window.ScrollTrigger || reduce) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.set('.reveal', { autoAlpha: 0 });
+  ScrollTrigger.batch('.reveal', { start: 'top 92%', once: true, onEnter: (els) => gsap.fromTo(els, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.12, ease: 'power2.out' }) });
+});
+</script>
+</body>
+</html>
