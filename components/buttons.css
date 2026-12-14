@@ -229,3 +229,6 @@ a.ux-stripe-btn:hover { text-decoration: none; }
 .ux-stripe-btn--sm { padding: 0.6rem 1.5rem; font-size: 0.75rem; }
 /* Selected state (active filter) */
 .ux-stripe-btn--active { --ux-bg: #F5232D; --ux-ring: #F5232D; }
+
+/* Site-wide safety net: never allow sideways scrolling on phones (clip keeps the sticky header working) */
+html { overflow-x: clip; }

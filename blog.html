@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blog &mdash; Uthira Corp Private Limited</title>
+<meta name="description" content="Articles and insights from Uthira Corp on construction, water plants, healthcare, industrial trading and digital marketing." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .card-hover{transition:box-shadow .3s,transform .3s}
+  .card-hover:hover{box-shadow:0 18px 36px rgba(11,27,58,.14);transform:translateY(-4px)}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="./components/blog-data.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/header.js"></script>
+
+<main id="blog-top">
+
+  <!-- HERO -->
+  <section class="bg-[#0b1b3a] py-12 text-white lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Insights</p>
+      <h1 class="mx-auto mt-4 max-w-4xl text-4xl font-bold leading-tight sm:text-5xl">Uthira Corp Blog</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Practical articles from our teams on construction, water plants, healthcare, industrial trading, and digital growth.</p>
+    </div>
+  </section>
+
+  <!-- ALL POSTS -->
+  <section id="all-posts" class="scroll-mt-24 bg-white py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-center justify-between gap-5 border-b border-black/10 pb-6 md:flex-row">
+        <h2 class="text-2xl font-bold text-[#0b1b3a]">All Articles</h2>
+        <div id="blog-filters" class="flex flex-wrap justify-center gap-2" role="group" aria-label="Filter articles by category"></div>
+      </div>
+      <div id="blog-list" class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4" aria-live="polite"></div>
+      <p id="blog-empty" class="mt-8 hidden text-center text-sm text-black/60">No articles in this category yet.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-white pb-12 lg:pb-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="relative isolate overflow-hidden rounded-3xl bg-[#0b1b3a] px-6 py-12 text-center text-white sm:px-12 lg:py-16">
+        <div class="absolute -right-16 -top-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/25 blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/15 blur-3xl"></div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Have A Question?</p>
+        <h2 class="mx-auto mt-4 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl">Talk to the team behind these articles</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Tell us about your project and the right division lead will reply within one working day.</p>
+        <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="contact.html" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Get in touch</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="tel:+919916304010" class="ux-stripe-btn ux-stripe-btn--dark"><span><i data-lucide="phone-call" class="h-4 w-4"></i>+91 99163 04010</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const B = window.UthiraBlog;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasGsap = window.gsap && !reduce;
+
+  /* ---------- Filters + list ---------- */
+  const categories = ['All', ...new Set(B.posts.map((p) => p.category))];
+  const filtersEl = document.getElementById('blog-filters');
+  const listEl = document.getElementById('blog-list');
+  const emptyEl = document.getElementById('blog-empty');
+  let current = new URLSearchParams(location.search).get('category') || 'All';
+  if (!categories.includes(current)) current = 'All';
+
+  const render = () => {
+    filtersEl.innerHTML = categories.map((c) => `
+      <button type="button" data-cat="${B.esc(c)}" aria-pressed="${c === current}" class="ux-stripe-btn ux-stripe-btn--sm ${c === current ? 'ux-stripe-btn--active' : 'ux-stripe-btn--outline'}"><span>${B.esc(c)}</span></button>`).join('');
+    const list = current === 'All' ? B.posts : B.posts.filter((p) => p.category === current);
+    listEl.innerHTML = list.map((p) => B.card(p, 'blog-card')).join('');
+    emptyEl.classList.toggle('hidden', list.length > 0);
+    if (window.lucide) lucide.createIcons();
+    if (hasGsap) gsap.fromTo('.blog-card', { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.5, stagger: 0.08, ease: 'power2.out' });
+  };
+
+  filtersEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-cat]');
+    if (!btn || btn.dataset.cat === current) return;
+    current = btn.dataset.cat;
+    const url = new URL(location.href);
+    if (current === 'All') url.searchParams.delete('category'); else url.searchParams.set('category', current);
+    history.replaceState(null, '', url);
+    render();
+  });
+
+  render();
+});
+</script>
+</body>
+</html>

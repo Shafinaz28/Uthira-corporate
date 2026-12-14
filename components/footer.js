@@ -3,15 +3,19 @@
     ['Home', 'index.html'],
     ['About Us', 'about.html'],
     ['Our Business', 'business.html'],
+    ['Construction', 'construction.html'],
+    ['Digital Marketing', 'digital-marketing.html'],
+    ['Blog', 'blog.html'],
     ['Contact', 'contact.html'],
     ['Get Quote', 'quote.html']
   ];
   const divisions = [
-    ['hard-hat', 'Civil &amp; Industrial Construction'],
-    ['heart-pulse', 'Multi-Specialty Hospital'],
-    ['boxes', 'Global Commodity Trading'],
+    ['hard-hat', 'Civil &amp; Industrial Construction', 'construction.html'],
+    ['heart-pulse', 'Multi-Specialty Hospital', 'hospital.html'],
+    ['boxes', 'Global Commodity Trading', 'trading.html'],
     ['cpu', 'Copper Wire Manufacturing'],
-    ['trending-up', 'Performance Digital Marketing']
+    ['trending-up', 'Performance Digital Marketing', 'digital-marketing.html'],
+    ['recycle', 'Organic Waste Management', 'organic-waste.html']
   ];
 
   const link = 'group inline-flex items-center gap-1.5 text-sm text-white/75 transition duration-200 hover:text-white';
@@ -50,7 +54,7 @@
           <nav class="lg:col-span-3" aria-label="Our divisions">
             <h3 class="${heading}">Our Divisions${underline}</h3>
             <ul class="mt-6 space-y-3">
-              ${divisions.map(([icon, label]) => `<li><a href="business.html#divisions-list" class="${link}"><i data-lucide="${icon}" class="h-4 w-4 shrink-0 text-[#F5232D]"></i><span>${label}</span></a></li>`).join('')}
+              ${divisions.map(([icon, label, href = 'business.html#divisions-list']) => `<li><a href="${href}" class="${link}"><i data-lucide="${icon}" class="h-4 w-4 shrink-0 text-[#F5232D]"></i><span>${label}</span></a></li>`).join('')}
             </ul>
           </nav>
 
@@ -60,7 +64,7 @@
             <ul class="mt-6 space-y-3.5 text-sm text-white/80">
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="map-pin" class="h-4 w-4"></i></span>
-                <span class="pt-1.5">Bengaluru, Karnataka, India</span>
+                <span class="pt-1.5">2nd Floor, No. 14/136, Basavanagudi, Bengaluru, Karnataka - 560004</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="phone-call" class="h-4 w-4"></i></span>

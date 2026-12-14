@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OWC Gaia 800 Compost Kit &mdash; Organic Waste Management &mdash; Uthira Corp Private Limited</title>
+<meta name="description" content="OWC Gaia 800 Compost Kit: a speedy, smell-free bulk organic waste converter for apartments, offices, resorts and community institutions. Handles 18 kg of wet waste a day per unit." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .card-hover{transition:box-shadow .3s,transform .3s}
+  .card-hover:hover{box-shadow:0 18px 36px rgba(11,27,58,.14);transform:translateY(-4px)}
+  .service-card .service-icon{transition:background-color .3s,color .3s}
+  .service-card:hover .service-icon{background-color:#F5232D;color:#fff}
+  /* Corner-shape cards (same design as the other service pages).
+     From Uiverse.io by eslam-hany - https://uiverse.io/eslam-hany/nasty-zebra-54
+     MIT License, Copyright (c) eslam-hany (Eslam Hany) */
+  .corner-card{position:relative;isolation:isolate;overflow:hidden}
+  .corner-card::before,.corner-card::after{position:absolute;content:"";width:20%;height:20%;z-index:-1;background-color:rgba(11,27,58,.08);transition:all .5s}
+  .corner-card::before{top:0;right:0;border-radius:0 1rem 0 100%}
+  .corner-card::after{bottom:0;left:0;border-radius:0 100% 0 1rem}
+  .corner-card h3,.corner-card p,.corner-card li,.corner-card ul,.corner-card .card-num{transition:color .3s,border-color .3s}
+  @media (min-width:1024px) and (hover:hover){
+    .corner-card:hover::before,.corner-card:hover::after{width:100%;height:100%;border-radius:1rem;background-color:#0b1b3a}
+    .corner-card:hover h3,.corner-card:hover p,.corner-card:hover li{color:#fff}
+    .corner-card:hover .card-num{color:rgba(255,255,255,.5)}
+    .corner-card:hover .service-icon{background-color:#fff;color:#0b1b3a}
+  }
+  .form-field{transition:border-color .2s,box-shadow .2s}
+  .form-field:focus{outline:none;border-color:#F5232D;box-shadow:0 0 0 3px rgba(245,35,45,.12)}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/header.js"></script>
+
+<main id="organic-top">
+
+  <!-- HERO (background image + white overlay; change the image in the <img> below) -->
+  <section class="relative isolate overflow-hidden bg-white py-20 text-[#0b1b3a] lg:py-28">
+    <img src="./assets/organic-waste-hero.png" alt="Bulk organic waste composters with kitchen and garden waste" class="absolute inset-0 -z-20 h-full w-full object-cover object-right" />
+    <!-- Phones: white shade over the whole photo. Large screens: white shade only on the left, where the text sits -->
+    <div class="absolute inset-0 -z-10 bg-white/80 lg:bg-transparent lg:bg-gradient-to-r lg:from-white lg:from-30% lg:via-white/70 lg:via-45% lg:to-transparent lg:to-60%" aria-hidden="true"></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-3xl text-center lg:mx-0 lg:max-w-xl lg:text-left">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Organic Waste Management</p>
+        <h1 class="mt-4 text-4xl font-bold leading-tight sm:text-5xl">OWC Gaia 800 Compost Kit</h1>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-black/75 lg:mx-0">A speedy, smell-free bulk organic waste converter that turns your community&rsquo;s kitchen and garden waste into rich compost, right where it is produced.</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-2 lg:justify-start">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold shadow-sm ring-1 ring-black/10"><i data-lucide="scale" class="h-4 w-4 text-[#F5232D]"></i>18 kg Wet Waste a Day</span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold shadow-sm ring-1 ring-black/10"><i data-lucide="wind" class="h-4 w-4 text-[#F5232D]"></i>Smell-Free</span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold shadow-sm ring-1 ring-black/10"><i data-lucide="hand" class="h-4 w-4 text-[#F5232D]"></i>No Stirring Needed</span>
+        </div>
+        <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
+          <a href="quote.html?division=compost" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Book a Free Demo</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="#specifications" class="ux-stripe-btn"><span>View Specifications</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS (navy strip) -->
+  <section class="bg-[#0b1b3a]">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <dl id="stats" class="grid grid-cols-2 divide-white/15 py-8 text-center lg:grid-cols-4 lg:divide-x"></dl>
+    </div>
+  </section>
+
+  <!-- OVERVIEW + SPECIFICATIONS -->
+  <section id="specifications" class="scroll-mt-24 bg-white py-12 lg:py-16">
+    <div class="mx-auto grid max-w-7xl items-start gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+      <div class="reveal">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Product Overview</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight text-[#0b1b3a] sm:text-4xl">Composting Made Easy for Your Whole Community</h2>
+        <p class="mt-5 text-base leading-relaxed text-black/75">The Gaia 800 is an aerobic &lsquo;hot pile&rsquo; composter built for decentralised, on-site waste processing. Instead of sending wet waste to a landfill, your community turns it into compost in a few weeks, with very little effort from your housekeeping team.</p>
+        <p class="mt-4 text-base leading-relaxed text-black/75">Built-in breathing towers keep air moving through the pile so it stays odour-free, and the ergonomic design makes harvesting finished compost simple. It fits on terraces, in open spaces, or near the entrance.</p>
+        <div class="mt-8 overflow-hidden rounded-2xl ring-1 ring-black/10">
+          <img src="./assets/organic-waste-hero.png" alt="OWC Gaia 800 and other organic waste composters" class="h-72 w-full object-cover object-right sm:h-80" />
+        </div>
+      </div>
+      <div class="reveal rounded-3xl bg-[#fffafa] p-6 ring-1 ring-black/5 sm:p-8">
+        <h3 class="flex items-center gap-2 text-xl font-bold text-[#0b1b3a]"><i data-lucide="clipboard-list" class="h-5 w-5 text-[#F5232D]"></i>Specifications</h3>
+        <dl id="spec-table" class="mt-5 divide-y divide-black/10 text-sm"></dl>
+
+        <!-- Sizing calculator -->
+        <div class="mt-8 rounded-2xl bg-[#0b1b3a] p-6 text-white">
+          <p class="flex items-center gap-2 font-semibold"><i data-lucide="calculator" class="h-5 w-5 text-[#F5232D]"></i>How many units do you need?</p>
+          <p class="mt-1 text-sm text-white/70">Gaia units are used in series: one for every 18 kg of organic waste a day.</p>
+          <label for="waste-kg" class="mt-5 block text-xs font-semibold uppercase tracking-widest text-white/60">Daily organic waste (kg)</label>
+          <div class="mt-2 flex items-center gap-3">
+            <input id="waste-kg" type="number" min="1" max="5000" step="1" value="40" inputmode="numeric" class="form-field w-32 rounded-lg border border-white/20 bg-white/10 px-4 py-2.5 text-base font-semibold text-white" />
+            <i data-lucide="arrow-right" class="h-5 w-5 text-white/50"></i>
+            <p class="text-sm" aria-live="polite"><span id="units-needed" class="text-3xl font-bold tabular-nums text-[#F5232D]">3</span> <span id="units-label">Gaia units</span></p>
+          </div>
+          <p class="mt-3 text-xs text-white/60">Not sure how much waste you produce? A family of four makes roughly 1 kg of kitchen waste a day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="scroll-mt-24 bg-[#fffafa] py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Why Gaia</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight text-[#0b1b3a] sm:text-4xl">Key Features</h2>
+        <p class="mt-5 text-base leading-relaxed text-black/70">Fast, clean, and simple enough that your housekeeping staff will be happy to use it.</p>
+      </div>
+      <div id="feature-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <!-- HOW TO USE -->
+  <section id="how-to-use" class="scroll-mt-24 bg-[#0b1b3a] py-12 text-white lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Directions for Use</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight sm:text-4xl">Five Simple Steps</h2>
+      </div>
+      <ol id="use-steps" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5"></ol>
+    </div>
+  </section>
+
+  <!-- IDEAL FOR -->
+  <section class="bg-white py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Ideal For</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight text-[#0b1b3a] sm:text-4xl">Built for Communities of Every Size</h2>
+      </div>
+      <div id="ideal-grid" class="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4"></div>
+      <div class="reveal mt-10 grid gap-6 md:grid-cols-2">
+        <div class="flex gap-4 rounded-2xl bg-[#fffafa] p-6 ring-1 ring-black/5">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="presentation" class="h-6 w-6"></i></span>
+          <div><h3 class="font-semibold text-[#0b1b3a]">Free Demo for Your Community</h3><p class="mt-1 text-sm leading-relaxed text-black/70">We run a demo for residents or staff to answer questions, so your community can make an informed decision.</p></div>
+        </div>
+        <div class="flex gap-4 rounded-2xl bg-[#fffafa] p-6 ring-1 ring-black/5">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="users" class="h-6 w-6"></i></span>
+          <div><h3 class="font-semibold text-[#0b1b3a]">Hands-On Staff Training</h3><p class="mt-1 text-sm leading-relaxed text-black/70">Detailed, practical training for your housekeeping team so the composters run smoothly from day one.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-white pb-12 lg:pb-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal relative isolate overflow-hidden rounded-3xl bg-[#0b1b3a] px-6 py-12 text-center text-white sm:px-12 lg:py-16">
+        <div class="absolute -right-16 -top-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/25 blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/15 blur-3xl"></div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Go Zero Waste</p>
+        <h2 class="mx-auto mt-4 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Turn your community&rsquo;s waste into compost</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Tell us how much organic waste you produce each day. We&rsquo;ll recommend the right setup, arrange a demo, and send you a quote.</p>
+        <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="quote.html?division=compost" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Get a Quote</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="tel:+919916304010" class="ux-stripe-btn ux-stripe-btn--dark"><span><i data-lucide="phone-call" class="h-4 w-4"></i>+91 99163 04010</span></a>
+        </div>
+        <p class="mt-6 flex items-center justify-center gap-2 text-xs text-white/60"><i data-lucide="mail" class="h-3.5 w-3.5 text-[#F5232D]"></i>uthiracorpvt@gmail.com &bull; Mon&ndash;Sat, 09:00&ndash;18:30 IST</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  /* ---------- DATA: edit numbers, specifications, features and steps here ---------- */
+  const KG_PER_UNIT = 18; // wet waste one Gaia unit handles per day
+  const stats = [
+    ['18 kg', 'Wet Waste per Day'],
+    ['3 Weeks', 'First Compost Harvest'],
+    ['2 Weeks', 'Every Harvest After'],
+    ['Zero', 'Stirring or Mixing']
+  ];
+  const specs = [
+    ['ruler', 'Dimensions', '40&Prime; H &times; 35&Prime; B &times; 35&Prime; W'],
+    ['package', 'Contents', '1 composter + base'],
+    ['scale', 'Capacity', '18 kg wet waste daily (per Gaia unit)'],
+    ['shield-check', 'Material', 'UV-stabilised, roto-moulded plastic'],
+    ['sun', 'Usage', 'Outdoor space with good ventilation'],
+    ['building-2', 'Ideal for', 'Apartments, offices, resorts &amp; community institutions']
+  ];
+  const features = [
+    { icon: 'flame', title: 'Aerobic Hot-Pile Composting', desc: 'Air-driven decomposition generates heat that breaks waste down quickly, so compost is ready in weeks.' },
+    { icon: 'wind', title: 'Breathing Towers, No Odour', desc: 'Internal breathing towers regulate air flow through the pile, keeping the composter free of foul smells.' },
+    { icon: 'hand', title: 'No Mixing or Stirring', desc: 'Just add waste and layer it. The contents never need to be turned, stirred, or shifted.' },
+    { icon: 'shovel', title: 'Easy Harvesting', desc: 'An ergonomic design makes it simple to take out finished compost without dismantling the unit.' },
+    { icon: 'map-pin', title: 'Fits Where You Need It', desc: 'Install on terraces, in open spaces, or near the entrance; anywhere outdoors with good ventilation.' },
+    { icon: 'sprout', title: 'A Living Lab for Children', desc: 'A working composter inspires neighbours and lets children learn about waste and soil first-hand.' }
+  ];
+  const useSteps = [
+    ['layers', 'Plan Your Units', `Use Gaia units in series: start with 1 for every ${KG_PER_UNIT} kg of organic waste a day.`],
+    ['trash-2', 'Add Daily Waste', 'Add the day’s organic waste from the kitchen and garden.'],
+    ['hand', 'Leave It Be', 'There is no need to mix, stir, or shift the contents.'],
+    ['sparkles', 'Layer Remix Powder', 'Sprinkle enough Remix Powder each day for smell-free composting.'],
+    ['shovel', 'Harvest Compost', 'Harvest after 3 weeks for the first cycle, then every 2 weeks.']
+  ];
+  const ideal = [
+    ['building', 'Apartments'],
+    ['briefcase', 'Offices'],
+    ['palmtree', 'Resorts'],
+    ['landmark', 'Community Institutions']
+  ];
+
+  /* ---------- RENDER ---------- */
+  document.getElementById('stats').innerHTML = stats.map(([n, label]) => `
+    <div class="flex flex-col-reverse px-4 py-4">
+      <dt class="mt-1 text-xs font-semibold uppercase tracking-widest text-white/70">${label}</dt>
+      <dd class="text-3xl font-bold tabular-nums text-[#F5232D] sm:text-4xl">${n}</dd>
+    </div>`).join('');
+
+  document.getElementById('spec-table').innerHTML = specs.map(([icon, k, v]) => `
+    <div class="flex items-start gap-3 py-3.5">
+      <i data-lucide="${icon}" class="mt-0.5 h-4 w-4 shrink-0 text-[#F5232D]"></i>
+      <dt class="w-28 shrink-0 font-semibold text-[#0b1b3a]">${k}</dt>
+      <dd class="text-black/75">${v}</dd>
+    </div>`).join('');
+
+  document.getElementById('feature-grid').innerHTML = features.map((d, i) => `
+    <article class="reveal service-card corner-card card-hover flex h-full flex-col rounded-2xl border border-[#0b1b3a]/25 bg-white p-7 shadow-sm">
+      <div class="flex items-center justify-between">
+        <span class="service-icon flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="${d.icon}" class="h-6 w-6"></i></span>
+        <span class="card-num text-sm font-semibold tabular-nums text-black/30">${String(i + 1).padStart(2, '0')}</span>
+      </div>
+      <h3 class="mt-6 text-xl font-semibold leading-snug text-[#0b1b3a]">${d.title}</h3>
+      <p class="mt-3 text-sm leading-relaxed text-black/70">${d.desc}</p>
+    </article>`).join('');
+
+  document.getElementById('use-steps').innerHTML = useSteps.map(([icon, title, text], i) => `
+    <li class="reveal card-hover flex flex-col items-center rounded-2xl border border-white/15 bg-white/[0.04] p-6 text-center">
+      <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/15 text-[#F5232D]"><i data-lucide="${icon}" class="h-6 w-6"></i></span>
+      <span class="mt-4 text-xs font-semibold uppercase tracking-widest text-white/40">Step ${i + 1}</span>
+      <h3 class="mt-2 text-lg font-semibold">${title}</h3>
+      <p class="mt-2 text-sm leading-relaxed text-white/75">${text}</p>
+    </li>`).join('');
+
+  document.getElementById('ideal-grid').innerHTML = ideal.map(([icon, label]) => `
+    <div class="reveal card-hover flex flex-col items-center gap-3 rounded-2xl border border-[#0b1b3a]/15 bg-white p-6 text-center shadow-sm">
+      <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#0b1b3a] text-white"><i data-lucide="${icon}" class="h-7 w-7"></i></span>
+      <p class="text-sm font-semibold text-[#0b1b3a] sm:text-base">${label}</p>
+    </div>`).join('');
+
+  /* ---------- Sizing calculator ---------- */
+  const kgInput = document.getElementById('waste-kg');
+  const update = () => {
+    const kg = Math.max(0, Number(kgInput.value) || 0);
+    const units = kg ? Math.ceil(kg / KG_PER_UNIT) : 0;
+    document.getElementById('units-needed').textContent = units;
+    document.getElementById('units-label').textContent = units === 1 ? 'Gaia unit' : 'Gaia units';
+  };
+  kgInput.addEventListener('input', update);
+  update();
+
+  if (window.lucide) lucide.createIcons();
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!window.gsap || !window.ScrollTrigger || reduce) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.set('.reveal', { autoAlpha: 0 });
+  ScrollTrigger.batch('.reveal', {
+    start: 'top 90%', once: true,
+    onEnter: (els) => gsap.fromTo(els, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.12, ease: 'power2.out' })
+  });
+});
+</script>
+</body>
+</html>

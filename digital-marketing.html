@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Digital Marketing &amp; IT Services &mdash; Uthira Corp Private Limited</title>
+<meta name="description" content="Uthira Digital: digital marketing and SEO, website and ecommerce development, Android and iOS apps, custom software, branding and graphic design, and business automation." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .card-hover{transition:box-shadow .3s,transform .3s}
+  .card-hover:hover{box-shadow:0 18px 36px rgba(11,27,58,.14);transform:translateY(-4px)}
+  .service-card .service-icon{transition:background-color .3s,color .3s}
+  .service-card:hover .service-icon{background-color:#F5232D;color:#fff}
+  /* Corner-shape cards (same design as the Home page "Why choose us" cards, in navy blue).
+     From Uiverse.io by eslam-hany - https://uiverse.io/eslam-hany/nasty-zebra-54
+     MIT License, Copyright (c) eslam-hany (Eslam Hany)
+     Navy corner shapes grow to fill the card on hover (large screens); text turns white. */
+  .corner-card{position:relative;isolation:isolate;overflow:hidden}
+  .corner-card::before,.corner-card::after{position:absolute;content:"";width:20%;height:20%;z-index:-1;background-color:rgba(11,27,58,.08);transition:all .5s}
+  .corner-card::before{top:0;right:0;border-radius:0 1rem 0 100%}
+  .corner-card::after{bottom:0;left:0;border-radius:0 100% 0 1rem}
+  .corner-card h3,.corner-card p,.corner-card li,.corner-card ul,.corner-card .card-num{transition:color .3s,border-color .3s}
+  @media (min-width:1024px) and (hover:hover){
+    .corner-card:hover::before,.corner-card:hover::after{width:100%;height:100%;border-radius:1rem;background-color:#0b1b3a}
+    .corner-card:hover h3,.corner-card:hover p,.corner-card:hover li{color:#fff}
+    .corner-card:hover ul{border-color:rgba(255,255,255,.2)}
+    .corner-card:hover .card-num{color:rgba(255,255,255,.5)}
+    .corner-card:hover .service-icon{background-color:#fff;color:#0b1b3a}
+  }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/header.js"></script>
+
+<main id="digital-top">
+
+  <!-- HERO (background photo + white overlay; change the image in the <img> below) -->
+  <section class="relative isolate overflow-hidden bg-white py-20 text-[#0b1b3a] lg:py-28">
+    <img src="./assets/digitalmarketing.png" alt="Uthira Digital team at work" class="absolute inset-0 -z-20 h-full w-full object-cover" />
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-white/85 via-white/80 to-white/90 md:from-white/70 md:via-white/55 md:to-white/75" aria-hidden="true"></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Uthira Digital</p>
+        <h1 class="mt-4 text-4xl font-bold leading-tight sm:text-5xl">Digital marketing &amp; technology that grows your business</h1>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-black/70">From search rankings to custom software, one team plans, builds, and markets your brand online, with clear reporting at every step.</p>
+        <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+          <a href="#services" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Our Services</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="contact.html" class="ux-stripe-btn"><span>Contact Us</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS (navy strip) -->
+  <section class="bg-[#0b1b3a]">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <dl id="stats" class="grid grid-cols-2 divide-white/15 py-8 text-center lg:grid-cols-4 lg:divide-x"></dl>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="scroll-mt-24 bg-[#fffafa] py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">What We Do</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight text-[#0b1b3a] sm:text-4xl">Our Services</h2>
+        <p class="mt-5 text-base leading-relaxed text-black/70">Six services, one accountable team. Pick one or combine them into a single growth plan.</p>
+      </div>
+      <div id="service-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="bg-[#0b1b3a] py-12 text-white lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">How We Work</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight sm:text-4xl">From First Call to Launch</h2>
+      </div>
+      <ol id="process-steps" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></ol>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-white py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal relative isolate overflow-hidden rounded-3xl bg-[#0b1b3a] px-6 py-12 text-center text-white sm:px-12 lg:py-16">
+        <div class="absolute -right-16 -top-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/25 blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/15 blur-3xl"></div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Start Your Project</p>
+        <h2 class="mx-auto mt-4 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Ready to grow your business online?</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Tell us what you need, whether that's a website, an app, or more customers. We reply within one working day.</p>
+        <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="quote.html?division=digital" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Get a Quote</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="tel:+919916304010" class="ux-stripe-btn ux-stripe-btn--dark"><span><i data-lucide="phone-call" class="h-4 w-4"></i>+91 99163 04010</span></a>
+        </div>
+        <p class="mt-6 flex items-center justify-center gap-2 text-xs text-white/60"><i data-lucide="mail" class="h-3.5 w-3.5 text-[#F5232D]"></i>uthiracorpvt@gmail.com &bull; Mon&ndash;Sat, 09:00&ndash;18:30 IST</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  /* ---------- DATA: edit numbers, services and steps here ---------- */
+  const stats = [
+    ['120+', 'Active Clients'],
+    ['3.4x', 'Qualified Leads'],
+    ['6', 'Digital Services'],
+    ['1', 'Accountable Team']
+  ];
+  const services = [
+    { icon: 'search', title: 'Digital Marketing &amp; SEO',
+      desc: 'Get found by the right customers through search, social, and paid campaigns that are measured against real leads and sales.',
+      points: ['Search engine optimisation (SEO)', 'Google &amp; Meta ads management', 'Social media marketing', 'Monthly performance reports'] },
+    { icon: 'shopping-cart', title: 'Website &amp; Ecommerce Development',
+      desc: 'Fast, mobile-friendly websites and online stores that look professional and turn visitors into enquiries and orders.',
+      points: ['Business &amp; corporate websites', 'Ecommerce stores with payments', 'Landing pages for campaigns', 'Hosting, security &amp; maintenance'] },
+    { icon: 'smartphone', title: 'Android &amp; iOS App Development',
+      desc: 'Native and cross-platform mobile apps, designed, built, and published to the Google Play Store and Apple App Store.',
+      points: ['Android &amp; iOS apps', 'Cross-platform (Flutter / React Native)', 'App store publishing', 'Updates &amp; ongoing support'] },
+    { icon: 'code-2', title: 'Custom Software Development',
+      desc: 'Software built around the way your business works: from internal tools and dashboards to full web applications.',
+      points: ['Web applications &amp; portals', 'CRM, ERP &amp; billing systems', 'Admin dashboards &amp; reports', 'API &amp; third-party integrations'] },
+    { icon: 'palette', title: 'Branding &amp; Graphic Design',
+      desc: 'A clear, consistent brand identity that makes your business recognisable online and in print.',
+      points: ['Logo &amp; brand identity', 'Social media creatives', 'Brochures, flyers &amp; banners', 'Packaging &amp; print design'] },
+    { icon: 'workflow', title: 'Business Automation',
+      desc: 'Save time and reduce errors by automating repetitive tasks across sales, operations, and customer communication.',
+      points: ['Workflow &amp; process automation', 'WhatsApp &amp; email automation', 'Lead capture &amp; CRM sync', 'Automated reports &amp; alerts'] }
+  ];
+  const steps = [
+    ['message-square', 'Discover', 'We learn your business, goals, customers, and competitors.'],
+    ['clipboard-list', 'Plan', 'You get a clear scope, timeline, and fixed quote before work starts.'],
+    ['rocket', 'Build &amp; Launch', 'We design, develop, test, and launch, with your review at each stage.'],
+    ['line-chart', 'Grow &amp; Support', 'Ongoing support, reporting, and improvements after launch.']
+  ];
+
+  /* ---------- RENDER ---------- */
+  document.getElementById('stats').innerHTML = stats.map(([n, label]) => `
+    <div class="flex flex-col-reverse px-4 py-4">
+      <dt class="mt-1 text-xs font-semibold uppercase tracking-widest text-white/70">${label}</dt>
+      <dd class="text-3xl font-bold tabular-nums text-[#F5232D] sm:text-4xl">${n}</dd>
+    </div>`).join('');
+
+  document.getElementById('service-grid').innerHTML = services.map((s, i) => `
+    <article class="reveal service-card corner-card card-hover flex h-full flex-col rounded-2xl border border-[#0b1b3a]/25 bg-white p-7 shadow-sm">
+      <div class="flex items-center justify-between">
+        <span class="service-icon flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="${s.icon}" class="h-6 w-6"></i></span>
+        <span class="card-num text-sm font-semibold tabular-nums text-black/30">${String(i + 1).padStart(2, '0')}</span>
+      </div>
+      <h3 class="mt-6 text-xl font-semibold leading-snug text-[#0b1b3a]">${s.title}</h3>
+      <p class="mt-3 text-sm leading-relaxed text-black/70">${s.desc}</p>
+      <ul class="mt-5 space-y-2.5 border-t border-black/10 pt-5">${s.points.map((p) => `<li class="flex items-start gap-2.5 text-sm font-medium text-[#0b1b3a]"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-[#F5232D]"></i><span>${p}</span></li>`).join('')}</ul>
+    </article>`).join('');
+
+  document.getElementById('process-steps').innerHTML = steps.map(([icon, title, text], i) => `
+    <li class="reveal card-hover rounded-2xl border border-white/15 bg-white/[0.04] p-7">
+      <div class="flex items-center justify-between">
+        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/15 text-[#F5232D]"><i data-lucide="${icon}" class="h-6 w-6"></i></span>
+        <span class="text-sm font-semibold tabular-nums text-white/40">Step ${i + 1}</span>
+      </div>
+      <h3 class="mt-6 text-lg font-semibold">${title}</h3>
+      <p class="mt-2 text-sm leading-relaxed text-white/75">${text}</p>
+    </li>`).join('');
+
+  if (window.lucide) lucide.createIcons();
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!window.gsap || !window.ScrollTrigger || reduce) return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Staggered reveal for each row of cards
+  gsap.set('.reveal', { autoAlpha: 0 });
+  ScrollTrigger.batch('.reveal', {
+    start: 'top 90%', once: true,
+    onEnter: (els) => gsap.fromTo(els, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.12, ease: 'power2.out' })
+  });
+});
+</script>
+</body>
+</html>

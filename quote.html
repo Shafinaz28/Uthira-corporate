@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Get a Quote &mdash; Uthira Corp Private Limited</title>
+<meta name="description" content="Request a quote from Uthira Corp for construction, water plants, hospital tie-ups, industrial trading or digital marketing." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .form-field{transition:border-color .2s,box-shadow .2s,background .2s}
+  .form-field:focus{outline:none;border-color:#F5232D;background:#fff;box-shadow:0 0 0 3px rgba(245,35,45,.12)}
+  .form-field[aria-invalid="true"]{border-color:#dc2626;background:#fef2f2}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/header.js"></script>
+
+<main id="quote-top">
+
+  <!-- HERO -->
+  <section class="bg-[#0b1b3a] py-12 text-white lg:py-16">
+    <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Get A Quote</p>
+      <h1 class="mt-4 text-4xl font-bold leading-tight sm:text-5xl">Tell us what you need</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Share a few details about your project or requirement. The right division lead will send you a quote within one working day.</p>
+    </div>
+  </section>
+
+  <!-- FORM + SIDEBAR -->
+  <section class="bg-[#fffafa] py-12 lg:py-16">
+    <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+
+      <div class="lg:col-span-8">
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/10 sm:p-8">
+          <h2 class="text-2xl font-bold text-[#0b1b3a]">Quote request</h2>
+          <p class="mt-2 text-sm text-black/70">Fields marked * are required.</p>
+
+          <form id="quote-form" class="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2" novalidate></form>
+
+          <div id="quote-success" class="hidden py-10 text-center" role="status">
+            <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="check" class="h-7 w-7"></i></span>
+            <h3 class="mt-5 text-xl font-bold text-[#0b1b3a]">Thank you!</h3>
+            <p id="quote-success-text" class="mx-auto mt-2 max-w-md text-sm text-black/70">Your request has been sent. We will reply within one working day.</p>
+            <button type="button" id="quote-again" class="ux-stripe-btn mt-6"><span>Send another request</span></button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="space-y-6 lg:col-span-4">
+        <div class="rounded-2xl bg-[#0b1b3a] p-6 text-white sm:p-8">
+          <h2 class="text-lg font-bold">What happens next?</h2>
+          <ol class="mt-5 space-y-4 text-sm">
+            <li class="flex gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#F5232D] text-xs font-bold">1</span><span class="text-white/80">Your request goes to the division you choose.</span></li>
+            <li class="flex gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#F5232D] text-xs font-bold">2</span><span class="text-white/80">A division lead reviews it and may call to clarify.</span></li>
+            <li class="flex gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#F5232D] text-xs font-bold">3</span><span class="text-white/80">You receive a clear, itemised quote.</span></li>
+          </ol>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/10 sm:p-8">
+          <h2 class="text-lg font-bold text-[#0b1b3a]">Prefer to talk?</h2>
+          <a href="tel:+919916304010" class="mt-4 flex items-center gap-3 text-sm font-medium text-[#0b1b3a] transition hover:text-[#F5232D]"><i data-lucide="phone-call" class="h-4 w-4 text-[#F5232D]"></i>+91 99163 04010</a>
+          <a href="mailto:uthiracorpvt@gmail.com" class="mt-3 flex items-center gap-3 break-all text-sm font-medium text-[#0b1b3a] transition hover:text-[#F5232D]"><i data-lucide="mail" class="h-4 w-4 shrink-0 text-[#F5232D]"></i>uthiracorpvt@gmail.com</a>
+          <p class="mt-3 flex items-center gap-3 text-sm text-black/60"><i data-lucide="clock" class="h-4 w-4 text-[#F5232D]"></i>Mon&ndash;Sat, 09:00&ndash;18:30 IST</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  /* ---------- FORM SETUP ----------
+     Set FORM_ENDPOINT to a form service URL (e.g. Formspree) to receive requests directly.
+     While it is empty, the form opens the visitor's email app with the request pre-filled. */
+  const FORM_ENDPOINT = '';
+  const TO_EMAIL = 'uthiracorpvt@gmail.com';
+
+  // value used in links (quote.html?division=construction) -> label shown in the form
+  const divisions = [
+    ['construction', 'Civil, Commercial & Industrial Construction'],
+    ['water', 'Water Treatment / Drinking Water Plant'],
+    ['hospital', 'Uthira Multi-Specialty Hospital'],
+    ['trading', 'Industrial & Commodity Trading'],
+    ['digital', 'Digital Marketing & IT Services'],
+    ['compost', 'Organic Waste Management (Gaia Composter)'],
+    ['other', 'General / Other']
+  ];
+
+  const fcls = 'form-field w-full rounded-lg border border-black/15 bg-[#fffafa] py-3 pl-10 pr-4 text-sm placeholder:text-black/45';
+  const icon = (n, pos = 'top-1/2 -translate-y-1/2') => `<i data-lucide="${n}" aria-hidden="true" class="pointer-events-none absolute left-3.5 ${pos} h-4 w-4 text-[#F5232D]"></i>`;
+  const field = (id, label, ic, type, ph, req, auto = '') => `
+    <div>
+      <label for="${id}" class="block text-sm font-medium text-[#0b1b3a]">${label}${req ? ' *' : ''}</label>
+      <div class="relative mt-1.5">${icon(ic)}<input id="${id}" name="${id}" type="${type}" ${req ? 'required' : ''} ${auto ? `autocomplete="${auto}"` : ''} placeholder="${ph}" class="${fcls}" /></div>
+    </div>`;
+
+  const form = document.getElementById('quote-form');
+  form.innerHTML = `
+    ${field('name', 'Full name', 'user-round', 'text', 'e.g. Karthik Subramanian', true, 'name')}
+    ${field('company', 'Company', 'building-2', 'text', 'Your organization', false, 'organization')}
+    ${field('email', 'Email', 'mail', 'email', 'you@company.com', true, 'email')}
+    ${field('phone', 'Phone', 'phone', 'tel', '+91 00000 00000', true, 'tel')}
+    <div class="sm:col-span-2">
+      <label for="division" class="block text-sm font-medium text-[#0b1b3a]">Service needed *</label>
+      <div class="relative mt-1.5">${icon('layers-3')}
+        <select id="division" name="division" required class="${fcls} appearance-none pr-10">
+          <option value="">Select a service</option>
+          ${divisions.map(([v, l]) => `<option value="${v}">${l.replace(/&/g, '&amp;')}</option>`).join('')}
+        </select>
+        <i data-lucide="chevron-down" aria-hidden="true" class="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-black/50"></i>
+      </div>
+    </div>
+    ${field('location', 'Project / delivery location', 'map-pin', 'text', 'e.g. Hosur, Tamil Nadu', false)}
+    ${field('timeline', 'When do you need it?', 'calendar', 'text', 'e.g. Within 3 months', false)}
+    <div class="sm:col-span-2">
+      <label for="details" class="block text-sm font-medium text-[#0b1b3a]">Requirement details *</label>
+      <div class="relative mt-1.5">${icon('message-square-text', 'top-3.5')}
+        <textarea id="details" name="details" rows="5" required placeholder="Size, quantity, materials, specifications or anything else that helps us price your request..." class="${fcls}"></textarea>
+      </div>
+    </div>
+    <p id="quote-error" class="hidden items-center gap-2 text-sm font-medium text-red-700 sm:col-span-2" role="alert"></p>
+    <div class="flex justify-end sm:col-span-2">
+      <button type="submit" id="quote-submit" class="ux-send-btn"><div class="ux-svg-wrapper-1"><div class="ux-svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" d="M0 0h24v24H0z"></path><path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path></svg></div></div><span>Request Quote</span></button>
+    </div>`;
+
+  // Pre-select the service when arriving from a division page (quote.html?division=hospital)
+  const pre = new URLSearchParams(location.search).get('division');
+  if (pre && divisions.some(([v]) => v === pre)) form.elements.division.value = pre;
+
+  const errorEl = document.getElementById('quote-error');
+  const fail = (msg, fields = []) => {
+    errorEl.textContent = msg; errorEl.classList.remove('hidden'); errorEl.classList.add('flex');
+    fields.forEach((f) => f.setAttribute('aria-invalid', 'true')); if (fields[0]) fields[0].focus();
+  };
+  form.addEventListener('input', (e) => e.target.removeAttribute('aria-invalid'));
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    errorEl.classList.add('hidden'); errorEl.classList.remove('flex');
+    const d = Object.fromEntries(new FormData(form));
+    const missing = ['name', 'email', 'phone', 'division', 'details'].filter((k) => !String(d[k] || '').trim()).map((k) => form.elements[k]);
+    if (missing.length) return fail('Please fill in all fields marked *.', missing);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return fail('Please enter a valid email address.', [form.elements.email]);
+    if (!/^[+()\d\s-]{7,20}$/.test(d.phone)) return fail('Please enter a valid phone number.', [form.elements.phone]);
+
+    const service = divisions.find(([v]) => v === d.division)[1];
+    const btn = document.getElementById('quote-submit');
+    btn.disabled = true;
+    try {
+      if (FORM_ENDPOINT) {
+        const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...d, service }) });
+        if (!res.ok) throw new Error('Request failed');
+      } else {
+        const body = `Name: ${d.name}\nCompany: ${d.company || '-'}\nEmail: ${d.email}\nPhone: ${d.phone}\nService: ${service}\nLocation: ${d.location || '-'}\nTimeline: ${d.timeline || '-'}\n\n${d.details}`;
+        window.location.href = `mailto:${TO_EMAIL}?subject=${encodeURIComponent('Quote request: ' + service)}&body=${encodeURIComponent(body)}`;
+        document.getElementById('quote-success-text').textContent = 'Your email app should open with the request ready. Press send there to complete it.';
+      }
+      form.classList.add('hidden');
+      document.getElementById('quote-success').classList.remove('hidden');
+    } catch (err) {
+      fail('Sorry, something went wrong. Please call or email us directly.');
+    } finally { btn.disabled = false; }
+  });
+
+  document.getElementById('quote-again').addEventListener('click', () => {
+    form.reset(); form.classList.remove('hidden');
+    document.getElementById('quote-success').classList.add('hidden');
+  });
+
+  if (window.lucide) lucide.createIcons();
+});
+</script>
+</body>
+</html>
