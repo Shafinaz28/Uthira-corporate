@@ -51,11 +51,17 @@ function doPost(e) {
 
     lock.waitLock(10000);
     const sheet = getSheet_();
-    const row = COLUMNS.map(([key]) => (key === 'timestamp' ? new Date() : clean_(data[key])));
+    const values = {};
+    COLUMNS.forEach(([key]) => { values[key] = key === 'timestamp' ? new Date() : clean_(data[key]); });
+
+    // Put each value under its matching header (by name), whatever order the sheet's columns are in.
+    const colOf = headerMap_(sheet);
+    const row = new Array(sheet.getLastColumn()).fill('');
+    COLUMNS.forEach(([key]) => { row[colOf[key]] = values[key]; });
     sheet.appendRow(row);
     lock.releaseLock();
 
-    notify_(row);
+    notify_(values);
     return json_({ ok: true });
   } catch (err) {
     console.error(err);
@@ -90,6 +96,27 @@ function getSheet_() {
   return sheet;
 }
 
+// Finds the column for every field by reading row 1. A header matches by its title
+// ("Location") or its key ("location"), ignoring case and spaces. Any missing header
+// is added as a new column at the end, so no field is ever dropped.
+function headerMap_(sheet) {
+  const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+  const lastCol = sheet.getLastColumn();
+  const headers = lastCol ? sheet.getRange(1, 1, 1, lastCol).getValues()[0].map(norm) : [];
+  const map = {};
+  COLUMNS.forEach(([key, title]) => {
+    let i = headers.indexOf(norm(title));
+    if (i === -1) i = headers.indexOf(norm(key));
+    if (i === -1) {
+      i = headers.length;
+      headers.push(norm(title));
+      sheet.getRange(1, i + 1).setValue(title).setFontWeight('bold').setBackground('#0b1b3a').setFontColor('#ffffff');
+    }
+    map[key] = i;
+  });
+  return map;
+}
+
 // Trims, limits length, and stops values like "=HYPERLINK(...)" from running as formulas.
 function clean_(value) {
   if (value === undefined || value === null) return '';
@@ -98,10 +125,10 @@ function clean_(value) {
   return s;
 }
 
-function notify_(row) {
+function notify_(values) {
   if (!NOTIFY_EMAIL) return;
   try {
-    const get = (key) => row[COLUMNS.findIndex(([k]) => k === key)];
+    const get = (key) => values[key];
     const body = COLUMNS.slice(1).map(([key, header]) => `${header}: ${get(key) || '-'}`).join('\n');
     const replyTo = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(get('email')) ? get('email') : undefined;
     MailApp.sendEmail({

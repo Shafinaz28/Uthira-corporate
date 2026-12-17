@@ -429,7 +429,7 @@ document.addEventListener('DOMContentLoaded', () => {
       inquiry.innerHTML = `<div class="py-8 text-center" role="status"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="check" class="h-7 w-7"></i></span><h4 class="mt-5 text-xl font-bold text-[#0b1b3a]">Thank you!</h4><p class="mx-auto mt-2 max-w-sm text-sm text-black/70">${FORM_ENDPOINT ? 'Your enquiry has been sent. We will reply within one working day.' : 'Your email app should open with the enquiry ready. Press send there to complete it.'}</p></div>`;
       if (window.lucide) lucide.createIcons();
     } catch (err) {
-      alert('Sorry, something went wrong. Please call +91 99163 04010 or email uthiracorpvt@gmail.com.');
+      if (!err.shownInPopup) alert('Sorry, something went wrong. Please call +91 99163 04010 or email uthiracorpvt@gmail.com.');
     }
   });
 
