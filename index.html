@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="y3KXlLTjEsyQmWzu1OQhcr2ZOFsyiUSA41LDZU8wWmM" />
 <title>Uthira Corp Private Limited</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,6 +45,7 @@ tailwind.config = { theme: { extend: {
 </head>
 
 <body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/preloader.js"></script>
 <script src="./components/header.js"></script>
 
 <!-- HERO SLIDER: slides scroll sideways automatically. Edit slides in HERO_SLIDES below (image, text, buttons) -->
@@ -310,6 +312,7 @@ tailwind.config = { theme: { extend: {
   </div>
 </section>
 
+<script src="./components/sheet-endpoint.js"></script>
 <script src="./components/footer.js"></script>
 <script src="./components/text-zoom.js"></script>
 
@@ -385,6 +388,7 @@ document.addEventListener('DOMContentLoaded', () => {
   html('#faq-list', faqs, (f) => `<div class="faq-item stagger-card rounded-xl bg-[#fffafa] ring-1 ring-black/5"><button type="button" class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left" aria-expanded="false"><span class="font-semibold text-[#0b1b3a]">${f[0]}</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-[#F5232D] transition-transform duration-300"></i></button><div class="faq-panel h-0 overflow-hidden"><p class="px-6 pb-5 text-sm leading-relaxed text-black/75">${f[1]}</p></div></div>`);
 
   $('#inquiry-form').innerHTML = `
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
     <div class="grid gap-5 sm:grid-cols-2">${inp(fields[0])}${inp(fields[1])}</div>
     <div class="grid gap-5 sm:grid-cols-2">${inp(fields[2])}
       <div><label for="division" class="block text-xs font-bold text-[#0b1b3a]">Business Division</label><div class="relative mt-2">${ico('briefcase')}
@@ -398,9 +402,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (window.lucide) lucide.createIcons();
 
   /* ---------- HOME ENQUIRY FORM ----------
-     Set FORM_ENDPOINT to a form service URL (e.g. Formspree) to receive enquiries directly.
+     Paste the Google Apps Script Web app URL into components/sheet-endpoint.js to save submissions to Google Sheets.
      While it is empty, the form opens the visitor's email app with the enquiry pre-filled. */
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = window.SHEET_ENDPOINT || '';
   const inquiry = $('#inquiry-form');
   inquiry.setAttribute('novalidate', '');
   inquiry.removeAttribute('action');
@@ -414,8 +418,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const division = inquiry.elements.division.selectedOptions[0].textContent;
     try {
       if (FORM_ENDPOINT) {
-        const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...d, division }) });
-        if (!res.ok) throw new Error('Request failed');
+        await window.sendToSheet('Home Enquiry', {
+          name: d['full-name'], company: d.company, email: d['work-email'], division,
+          message: d['project-scope'], website: d.website
+        });
       } else {
         const body = `Name: ${d['full-name']}\nCompany: ${d.company || '-'}\nEmail: ${d['work-email']}\nDivision: ${division}\n\n${d['project-scope']}`;
         window.location.href = `mailto:uthiracorpvt@gmail.com?subject=${encodeURIComponent('Website enquiry: ' + division)}&body=${encodeURIComponent(body)}`;

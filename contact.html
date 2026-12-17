@@ -29,6 +29,7 @@ tailwind.config = { theme: { extend: {
 </head>
 
 <body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/preloader.js"></script>
 <script src="./components/header.js"></script>
 
 <main id="contact-top">
@@ -78,6 +79,7 @@ tailwind.config = { theme: { extend: {
           <p class="mt-2 text-sm text-black/70">Fields marked * are required. We reply within one working day.</p>
 
           <form id="contact-form" class="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2" novalidate>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
             <div>
               <label for="name" class="block text-sm font-medium text-[#0b1b3a]">Full name *</label>
               <div class="relative mt-1.5">
@@ -171,6 +173,7 @@ tailwind.config = { theme: { extend: {
 
 </main>
 
+<script src="./components/sheet-endpoint.js"></script>
 <script src="./components/footer.js"></script>
 <script src="./components/text-zoom.js"></script>
 
@@ -179,9 +182,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (window.lucide) lucide.createIcons();
   const yearEl = document.getElementById('year'); if (yearEl) yearEl.textContent = new Date().getFullYear();
   /* ---------- FORM ----------
-     Set FORM_ENDPOINT to a form service URL (e.g. Formspree) or your own API to receive messages.
+     Paste the Google Apps Script Web app URL into components/sheet-endpoint.js to save submissions to Google Sheets.
      While it is empty, the form opens the visitor's email app with the message pre-filled instead. */
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = window.SHEET_ENDPOINT || '';
   const TO_EMAIL = 'uthiracorpvt@gmail.com';
 
   const form = document.getElementById('contact-form'), errorEl = document.getElementById('form-error');
@@ -205,8 +208,10 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.disabled = true;
     try {
       if (FORM_ENDPOINT) {
-        const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) });
-        if (!res.ok) throw new Error('Request failed');
+        await window.sendToSheet('Contact', {
+          name: d.name, company: d.company, email: d.email, phone: d.phone,
+          division: form.elements.division.selectedOptions[0].textContent.trim(), message: d.message, website: d.website
+        });
       } else {
         const body = `Name: ${d.name}\nCompany: ${d.company || '-'}\nEmail: ${d.email}\nPhone: ${d.phone || '-'}\nDivision: ${d.division}\n\n${d.message}`;
         window.location.href = `mailto:${TO_EMAIL}?subject=${encodeURIComponent('Website enquiry: ' + d.division)}&body=${encodeURIComponent(body)}`;

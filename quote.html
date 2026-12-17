@@ -26,6 +26,7 @@ tailwind.config = { theme: { extend: {
 </head>
 
 <body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/preloader.js"></script>
 <script src="./components/header.js"></script>
 
 <main id="quote-top">
@@ -81,15 +82,16 @@ tailwind.config = { theme: { extend: {
 
 </main>
 
+<script src="./components/sheet-endpoint.js"></script>
 <script src="./components/footer.js"></script>
 <script src="./components/text-zoom.js"></script>
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   /* ---------- FORM SETUP ----------
-     Set FORM_ENDPOINT to a form service URL (e.g. Formspree) to receive requests directly.
+     Paste the Google Apps Script Web app URL into components/sheet-endpoint.js to save submissions to Google Sheets.
      While it is empty, the form opens the visitor's email app with the request pre-filled. */
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = window.SHEET_ENDPOINT || '';
   const TO_EMAIL = 'uthiracorpvt@gmail.com';
 
   // value used in links (quote.html?division=construction) -> label shown in the form
@@ -113,6 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const form = document.getElementById('quote-form');
   form.innerHTML = `
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
     ${field('name', 'Full name', 'user-round', 'text', 'e.g. Karthik Subramanian', true, 'name')}
     ${field('company', 'Company', 'building-2', 'text', 'Your organization', false, 'organization')}
     ${field('email', 'Email', 'mail', 'email', 'you@company.com', true, 'email')}
@@ -165,8 +168,10 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.disabled = true;
     try {
       if (FORM_ENDPOINT) {
-        const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...d, service }) });
-        if (!res.ok) throw new Error('Request failed');
+        await window.sendToSheet('Get Quote', {
+          name: d.name, company: d.company, email: d.email, phone: d.phone, division: service,
+          location: d.location, timeline: d.timeline, message: d.details, website: d.website
+        });
       } else {
         const body = `Name: ${d.name}\nCompany: ${d.company || '-'}\nEmail: ${d.email}\nPhone: ${d.phone}\nService: ${service}\nLocation: ${d.location || '-'}\nTimeline: ${d.timeline || '-'}\n\n${d.details}`;
         window.location.href = `mailto:${TO_EMAIL}?subject=${encodeURIComponent('Quote request: ' + service)}&body=${encodeURIComponent(body)}`;
