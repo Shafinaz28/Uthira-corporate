@@ -86,7 +86,7 @@
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="phone-call" class="h-4 w-4"></i></span>
-                <span class="flex flex-col gap-1 pt-1.5"><a href="tel:+919845192255" class="transition hover:text-white">+91 98451 92255</a><a href="tel:+919590902999" class="transition hover:text-white">+91 95909 02999</a></span>
+                <span class="flex flex-col gap-1 pt-1.5"><a href="tel:+919845192255" class="transition hover:text-white">+91 98451 92255</a><a href="tel:+919590902999" class="transition hover:text-white">+91 95909 02999</a><a href="tel:+919150753232" class="transition hover:text-white">+91 91507 53232</a></span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="mail" class="h-4 w-4"></i></span>
@@ -94,7 +94,7 @@
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="clock" class="h-4 w-4"></i></span>
-                <span class="pt-1.5">Mon&ndash;Sat, 09:00&ndash;18:30 IST</span>
+                <span class="pt-1.5">Open 24/7</span>
               </li>
             </ul>
           </div>
