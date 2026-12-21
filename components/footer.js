@@ -13,9 +13,20 @@
     ['hard-hat', 'Civil &amp; Industrial Construction', 'construction.html'],
     ['heart-pulse', 'Multi-Specialty Hospital', 'hospital.html'],
     ['boxes', 'Global Commodity Trading', 'trading.html'],
+    ['drill', 'CNC Cutting Tools', 'cnc-tools.html'],
     ['cpu', 'Copper Wire Manufacturing'],
     ['trending-up', 'Performance Digital Marketing', 'digital-marketing.html'],
     ['recycle', 'Organic Waste Management', 'organic-waste.html']
+  ];
+
+  /* Social links: replace '#' with the full page link (e.g. https://www.facebook.com/yourpage) */
+  const socials = [
+    ['Instagram', 'https://www.instagram.com/uthiracorp', 'hover:bg-gradient-to-tr hover:from-[#f9ce34] hover:via-[#ee2a7b] hover:to-[#6228d7]',
+      '<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>'],
+    ['Facebook', 'https://www.facebook.com/profile.php?id=61597717327184', 'hover:bg-[#1877F2]',
+      '<svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1.3 1.3-1.3H17V2.2C16.6 2.1 15.4 2 14.1 2 11.3 2 9.5 3.7 9.5 6.7v1.8H6.5V12h3v10H14V12h2.8l.5-3.5H14z"/></svg>'],
+    ['LinkedIn', 'https://www.linkedin.com/company/uthira-corp-private-limited/', 'hover:bg-[#0A66C2]',
+      '<svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>']
   ];
 
   const link = 'group inline-flex items-center gap-1.5 text-sm text-white/75 transition duration-200 hover:text-white';
@@ -37,9 +48,16 @@
               <img src="./assets/logo.png" alt="Uthira Corp Logo" class="h-16 w-auto object-contain" />
             </a>
             <p class="mt-5 max-w-sm text-sm leading-relaxed text-white/70">
-              Integrated multi-sector enterprise operating across civil construction, multi-specialty healthcare, global trading, copper wire manufacturing, and digital marketing.
+              Integrated multi-sector enterprise operating across civil construction, multi-specialty healthcare, global trading, CNC cutting tools, copper wire manufacturing, and digital marketing.
             </p>
             <a href="quote.html" class="ux-arrow-btn mt-7"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Request a Quote</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+            <!-- Social links -->
+            <div class="mt-8">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/60">Follow us</p>
+              <div class="mt-3 flex items-center gap-3">
+                ${socials.map(([name, href, hover, svg]) => `<a href="${href}" ${href === '#' ? '' : 'target="_blank" rel="noopener"'} aria-label="Uthira Corp on ${name}" title="${name}" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white/85 transition duration-200 hover:-translate-y-0.5 hover:text-white ${hover}">${svg}</a>`).join('')}
+              </div>
+            </div>
           </div>
 
           <!-- Company -->
@@ -64,15 +82,15 @@
             <ul class="mt-6 space-y-3.5 text-sm text-white/80">
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="map-pin" class="h-4 w-4"></i></span>
-                <span class="pt-1.5">2nd Floor, No. 14/136, Basavanagudi, Bengaluru, Karnataka - 560004</span>
+                <span class="pt-1.5">No 39, 2nd Floor, M N Krishna Rao Road, Basavanagudi, Bengaluru, Karnataka - 560004</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="phone-call" class="h-4 w-4"></i></span>
-                <a href="tel:+919916304010" class="pt-1.5 transition hover:text-white">+91 99163 04010</a>
+                <span class="flex flex-col gap-1 pt-1.5"><a href="tel:+919845192255" class="transition hover:text-white">+91 98451 92255</a><a href="tel:+919916304010" class="transition hover:text-white">+91 99163 04010</a><a href="tel:+919590902999" class="transition hover:text-white">+91 95909 02999</a></span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="mail" class="h-4 w-4"></i></span>
-                <a href="mailto:uthiracorpvt@gmail.com" class="break-all pt-1.5 transition hover:text-white">uthiracorpvt@gmail.com</a>
+                <span class="flex flex-col gap-1 pt-1.5"><a href="mailto:contact@uthiracorp.com" class="break-all transition hover:text-white">contact@uthiracorp.com</a></span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="clock" class="h-4 w-4"></i></span>
@@ -93,7 +111,7 @@
       </div>
     </footer>
 
-    <a href="https://wa.me/919916304010?text=Hello%20Uthira%20Corp%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+    <a href="https://wa.me/919845192255?text=Hello%20Uthira%20Corp%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
        target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"
        class="group fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/25 transition duration-200 hover:scale-110 hover:bg-[#1ebe5a] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40 md:bottom-6 md:right-6">
       <span class="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366] opacity-30"></span>

@@ -232,10 +232,10 @@ tailwind.config = { theme: { extend: {
 <!-- WHY -->
 <section id="why" class="bg-white py-10 md:py-16">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-    <div class="mx-auto max-w-2xl text-center">
+    <div class="mx-auto max-w-4xl text-center">
       <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Why Uthira</p>
-      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-3xl lg:text-4xl">Built on trust, tested on every project</h2>
-      <p class="mt-4 text-sm leading-relaxed text-black/75 sm:text-base">Decades of discipline across every division, delivered with one standard of quality.</p>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-3xl md:whitespace-nowrap lg:text-4xl">Built on trust, tested on every project</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-black/75 sm:text-base">Decades of discipline across every division, delivered with one standard of quality.</p>
     </div>
     <div id="why-grid" class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3"></div>
   </div>
@@ -273,9 +273,7 @@ tailwind.config = { theme: { extend: {
   <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
     <div class="mx-auto max-w-2xl">
       <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">FAQ</p>
-      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-4xl">Frequently asked questions</h2>
-      <p class="mt-4 text-sm leading-relaxed text-black/70">Can&rsquo;t find your answer? Our Corp desk replies within one working day.</p>
-    </div>
+      <h2 data-split class="mt-3 text-3xl font-bold leading-tight text-[#0b1b3a] md:text-4xl">Frequently asked questions</h2>    </div>
     <div id="faq-list" class="mx-auto mt-8 max-w-4xl space-y-3 text-left"></div>
     <a href="#contact" class="ux-arrow-btn mx-auto mt-8"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Ask a question</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
   </div>
@@ -292,16 +290,24 @@ tailwind.config = { theme: { extend: {
 
     <div class="reveal mt-8 grid overflow-hidden rounded-3xl bg-white shadow-xl ring-1 ring-black/5 lg:grid-cols-12">
       <!-- Details panel -->
-      <div class="relative isolate overflow-hidden bg-[#0b1b3a] p-8 text-white lg:col-span-5 lg:p-10">
+      <div class="relative isolate flex flex-col overflow-hidden bg-[#0b1b3a] p-6 text-white lg:col-span-5 lg:p-8">
         <div class="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-[#F5232D]/30 blur-3xl"></div>
         <div class="absolute -bottom-20 -left-16 -z-10 h-56 w-56 rounded-full bg-[#F5232D]/15 blur-3xl"></div>
-        <h3 class="text-xl font-bold">Contact details</h3>
-        <p class="mt-2 text-sm text-white/70">We reply within one working day.</p>
-        <ul class="mt-8 space-y-6">
-          <li class="flex items-start gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F5232D]"><i data-lucide="map-pin" class="h-5 w-5"></i></span><div><p class="text-xs font-semibold uppercase tracking-widest text-white/60">Registered Headquarters</p><p class="mt-1 text-sm font-medium">2nd Floor, No. 14/136, Basavanagudi, Bengaluru, Karnataka - 560004</p></div></li>
-          <li class="flex items-start gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F5232D]"><i data-lucide="phone-call" class="h-5 w-5"></i></span><div><p class="text-xs font-semibold uppercase tracking-widest text-white/60">Corp Switchboard</p><a href="tel:+919916304010" class="mt-1 block text-sm font-medium transition hover:text-[#F5232D]">+91 99163 04010</a><p class="mt-0.5 text-xs text-white/60">Mon&ndash;Sat, 09:00&ndash;18:30 IST</p></div></li>
-          <li class="flex items-start gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F5232D]"><i data-lucide="mail" class="h-5 w-5"></i></span><div><p class="text-xs font-semibold uppercase tracking-widest text-white/60">Central Procurement &amp; Desk</p><a href="mailto:uthiracorpvt@gmail.com" class="mt-1 block break-all text-sm font-medium transition hover:text-[#F5232D]">uthiracorpvt@gmail.com</a></div></li>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Get in touch</p>
+        <h3 class="mt-2 text-2xl font-bold">Contact details</h3>
+        <p class="mt-1 text-sm text-white/70">We reply within one working day.</p>
+        <ul class="mt-5 divide-y divide-white/10 rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-sm">
+          <li class="flex items-start gap-3 px-4 py-3.5"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#F5232D]/15 text-[#F5232D] ring-1 ring-[#F5232D]/25"><i data-lucide="map-pin" class="h-4 w-4"></i></span><div><p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/55">Registered Headquarters</p><p class="mt-1 text-sm font-medium leading-snug">No 39, 2nd Floor, M N Krishna Rao Road, Basavanagudi, Bengaluru, Karnataka - 560004</p><a href="https://www.google.com/maps/search/?api=1&amp;query=No+39+M+N+Krishna+Rao+Road+Basavanagudi+Bengaluru+560004" target="_blank" rel="noopener" class="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-[#F5232D] transition hover:text-white">Get directions<i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i></a></div></li>
+          <li class="flex items-start gap-3 px-4 py-3.5"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#F5232D]/15 text-[#F5232D] ring-1 ring-[#F5232D]/25"><i data-lucide="phone-call" class="h-4 w-4"></i></span><div class="min-w-0 flex-1"><div class="grid gap-0.5 pt-1.5"><a href="tel:+919845192255" class="group flex items-center gap-2 py-0.5 text-sm font-semibold tabular-nums transition hover:text-[#F5232D]"><span>+91 98451 92255</span><i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-[#F5232D] opacity-0 transition group-hover:opacity-100"></i></a><a href="tel:+919916304010" class="group flex items-center gap-2 py-0.5 text-sm font-semibold tabular-nums transition hover:text-[#F5232D]"><span>+91 99163 04010</span><i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-[#F5232D] opacity-0 transition group-hover:opacity-100"></i></a><a href="tel:+919590902999" class="group flex items-center gap-2 py-0.5 text-sm font-semibold tabular-nums transition hover:text-[#F5232D]"><span>+91 95909 02999</span><i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-[#F5232D] opacity-0 transition group-hover:opacity-100"></i></a></div></div></li>
+          <li class="flex items-start gap-3 px-4 py-3.5"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#F5232D]/15 text-[#F5232D] ring-1 ring-[#F5232D]/25"><i data-lucide="mail" class="h-4 w-4"></i></span><div class="min-w-0"><a href="mailto:contact@uthiracorp.com" class="block break-all pt-2 text-sm font-medium transition hover:text-[#F5232D]">contact@uthiracorp.com</a></div></li>
         </ul>
+        <div class="mt-auto pt-5">
+          <p class="flex items-center gap-2 text-xs text-white/60"><i data-lucide="clock" class="h-3.5 w-3.5 text-[#F5232D]"></i>Mon&ndash;Sat, 09:00&ndash;18:30 IST</p>
+          <div class="mt-3 grid grid-cols-2 gap-3">
+            <a href="tel:+919845192255" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#F5232D] px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#F5232D]/20 transition hover:bg-white hover:text-[#F5232D]"><i data-lucide="phone-call" class="h-4 w-4"></i>Call Now</a>
+            <a href="https://wa.me/919845192255?text=Hello%20Uthira%20Corp%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 px-4 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white hover:text-[#0b1b3a]"><i data-lucide="message-circle" class="h-4 w-4"></i>WhatsApp</a>
+          </div>
+        </div>
       </div>
       <!-- Form -->
       <div class="p-6 sm:p-8 lg:col-span-7 lg:p-10">
@@ -330,14 +336,15 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'construction', icon: 'hard-hat', tab: 'Construction', img: 'civilconstruction.png', kick: 'UTHIRA INFRA & EPC • 4.2M SQ.FT DELIVERED', title: 'Civil, Commercial & Industrial Construction', desc: 'Turnkey engineering, procurement, and construction (EPC) for industrial plants, healthcare campuses, commercial towers, and public infrastructure.', f: [['Turnkey Industrial EPC', 'Pre-engineered steel structures & factory floors'], ['Commercial & Institutional', 'Hospitals, office complexes & green-certified builds']], cta: 'Explore Construction Services', href: 'construction.html' },
     { id: 'hospital', icon: 'heart-pulse', tab: 'Hospital', img: 'hospital.png', kick: 'UTHIRA HEALTHCARE • 24/7 MULTI-SPECIALTY CARE', title: 'Hospital & Pharmacy', desc: 'Multi-specialty hospital care, critical care, diagnostics, and pharmacy services for patients, families, and Corp health partners.', f: [['Critical Care & Diagnostics', 'Advanced ICU, emergency trauma & precision imaging'], ['Retail & Corp Pharmacy', '24/7 medicine dispensing & employee wellness programs']], cta: 'Visit Our Hospital', href: 'hospital.html' },
     { id: 'trading', icon: 'boxes', tab: 'Trading', img: 'metalscrap.png', kick: 'UTHIRA METALS & COMMODITIES • PAN-INDIA SUPPLY', title: 'Metal Scrap & Industrial Trading', desc: 'Metal scrap buying and selling, industrial material sourcing, and bulk trade contracts across India with transparent grading and logistics.', f: [['Ferrous & Non-Ferrous Scrap', 'Certified sorting, weighing & yard-to-mill recovery'], ['Bulk Industrial Contracts', 'Reliable raw material procurement for manufacturers']], cta: 'Explore Trading Services', href: 'trading.html' },
+    { id: 'cnc', icon: 'drill', tab: 'CNC Tools', img: 'cnc-inserts.png', kick: 'UTHIRA CNC TOOLS • CARBIDE & HSS CUTTING TOOLS', title: 'CNC Cutting Tools', desc: 'End mills, drills, turning and milling inserts, taps, reamers, and tool holders for CNC machining centres and lathes, supplied to workshops and manufacturers.', f: [['End Mills, Drills & Inserts', 'Carbide and HSS tools for steel, stainless, aluminium & cast iron'], ['Help Choosing the Right Tool', 'Share your job and we suggest the grade, coating & size']], cta: 'Explore CNC Tools', href: 'cnc-tools.html' },
     { id: 'marketing', icon: 'trending-up', tab: 'Digital Marketing', img: 'digitalmarketing.png', kick: 'UTHIRA DIGITAL • B2B & HEALTHCARE GROWTH', title: 'Performance Digital Marketing', desc: 'Full-funnel demand generation, enterprise SEO, paid media, and conversion architecture for healthcare groups and manufacturers.', f: [['Enterprise SEO & Paid Media', 'High-intent lead pipelines across search & social'], ['Conversion Architecture', 'Landing page optimization, analytics & CRM attribution']], cta: 'Explore Digital Services', href: 'digital-marketing.html' },
     { id: 'organic', icon: 'recycle', tab: 'Organic Waste', img: 'organic-waste-hero.png', kick: 'ORGANIC WASTE MANAGEMENT • 18 KG WET WASTE / DAY', title: 'OWC Gaia 800 Compost Kit', desc: 'A speedy, smell-free bulk organic waste converter that turns kitchen and garden waste into compost on site, for apartments, offices, resorts and community institutions.', f: [['Smell-Free Composting', 'Breathing towers keep air moving, so there is no foul odour'], ['No Stirring Needed', 'Add waste daily and harvest compost every 2 weeks']], cta: 'Explore Compost Kit', href: 'organic-waste.html' }
   ];
   const synergy = [
-    ['boxes', 'Global Trading', 'Sources non-ferrous metals, structural steel, and polymers at LME-indexed rates.'],
-    ['hard-hat', 'Construction & EPC', 'Delivers factories, commercial towers, and medical campuses on turnkey schedules.'],
-    ['heart-pulse', 'Multi-Specialty Care', 'Operates a 250-bed NABH hospital and industrial occupational health programs.'],
-    ['trending-up', 'Digital Marketing', 'Scales B2B demand, enterprise SEO, and export pipeline for partner brands.']
+    ['boxes', 'Global Trading', 'Sources non-ferrous metals, structural steel, and polymers at LME-indexed rates.', 'trading.html'],
+    ['hard-hat', 'Construction & EPC', 'Delivers factories, commercial towers, and medical campuses on turnkey schedules.', 'construction.html'],
+    ['heart-pulse', 'Multi-Specialty Care', 'Operates a 250-bed NABH hospital and industrial occupational health programs.', 'hospital.html'],
+    ['trending-up', 'Digital Marketing', 'Scales B2B demand, enterprise SEO, and export pipeline for partner brands.', 'digital-marketing.html']
   ];
   const why = [
     ['shield-check', 'Quality Certified', 'In-house testing, NABH protocols and structural QA on every site.'],
@@ -355,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Home shows the 4 newest posts from components/blog-data.js
   const blog = window.UthiraBlog ? window.UthiraBlog.posts.slice(0, 4) : [];
   const faqs = [
-    ['Which industries does Uthira Corp operate in?', 'We operate in civil and industrial construction, hospital and pharmacy services, metal scrap and industrial trading, and performance digital marketing.'],
+    ['Which industries does Uthira Corp operate in?', 'We operate in civil and industrial construction, hospital and pharmacy services, metal scrap and industrial trading, CNC cutting tools, performance digital marketing, and organic waste management.'],
     ['How do I request a construction bid or trade quote?', 'Use the Corp inquiry form below or the quote page. Select the division and share your scope; the division lead will respond with next steps.'],
     ['Do you offer Corp tie-ups for hospital services?', 'Yes. We offer cashless occupational health, trauma coverage and employee wellness programs for industrial employers.'],
     ['Where are you located and what are your working hours?', 'Our registered headquarters is in Bengaluru, Karnataka. The Corp switchboard is open Monday to Saturday, 09:00 to 18:30 IST.'],
@@ -380,7 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="mt-6 grid gap-6 border-y border-black/10 py-5 sm:grid-cols-2">${b.f.map((f) => `<div class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-[#F5232D]"></i><div><h4 class="text-sm font-bold text-[#0b1b3a]">${f[0]}</h4><p class="mt-1 text-xs leading-relaxed">${f[1]}</p></div></div>`).join('')}</div>
     <a href="${b.href}" class="ux-arrow-btn mt-7"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">${b.cta}</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a></div></div>`);
 
-  html('#synergy-grid', synergy, (s, i) => `<div class="stagger-card card-hover relative flex flex-col items-center rounded-xl border border-white/20 bg-white/[0.03] p-6 text-center hover:border-[#F5232D] hover:bg-white/[0.06]"><span class="absolute right-5 top-5 font-mono text-xs text-white/40">0${i + 1}</span><i data-lucide="${s[0]}" class="h-6 w-6 text-[#F5232D]"></i><h3 class="mt-5 text-base font-bold">${s[1]}</h3><p class="mt-2.5 text-xs leading-relaxed text-white/80">${s[2]}</p></div>`);
+  html('#synergy-grid', synergy, (s, i) => `<a href="${s[3]}" class="stagger-card card-hover relative flex cursor-pointer flex-col items-center rounded-xl border border-white/20 bg-white/[0.03] p-6 text-center hover:border-[#F5232D] hover:bg-white/[0.06]"><span class="absolute right-5 top-5 font-mono text-xs text-white/40">0${i + 1}</span><i data-lucide="${s[0]}" class="h-6 w-6 text-[#F5232D]"></i><h3 class="mt-5 text-base font-bold">${s[1]}</h3><p class="mt-2.5 text-xs leading-relaxed text-white/80">${s[2]}</p></a>`);
   html('#why-grid', why, (w) => `<div class="stagger-card corner-card card-hover group rounded-2xl border border-[#F5232D] bg-white p-4 text-center shadow-sm ring-1 ring-black/5 sm:p-7"><span class="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D] transition group-hover:bg-[#F5232D] group-hover:text-white lg:group-hover:bg-white lg:group-hover:text-[#F5232D]"><i data-lucide="${w[0]}" class="h-6 w-6"></i></span><h3 class="mt-5 text-base font-bold text-[#0b1b3a] sm:text-lg lg:group-hover:text-white">${w[1]}</h3><p class="mt-2 text-sm leading-relaxed text-black/75 lg:group-hover:text-white">${w[2]}</p></div>`);
   html('#steps', steps, (s, i) => `<div class="stagger-card relative text-center md:text-left"><span class="relative z-10 mx-auto flex h-12 w-12 items-center justify-center rounded-full ${i === 3 ? 'bg-[#F5232D]' : 'bg-[#0b1b3a]'} font-bold text-white md:mx-0">${i + 1}</span><h3 class="mt-4 font-bold text-[#0b1b3a]">${s[0]}</h3><p class="mt-1.5 text-sm text-black/70">${s[1]}</p></div>`);
   html('#outcome-cards', outcomes, (o) => `<div class="stagger-card card-hover flex flex-col justify-between gap-6 rounded-2xl bg-[#fffafa] p-7 ring-1 ring-black/5 sm:p-8"><div><div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="${o[0]}" class="h-5 w-5"></i></span><p class="font-mono text-xs font-semibold uppercase tracking-widest text-[#F5232D]">${o[1]}</p></div><h3 class="mt-5 text-xl font-bold text-[#0b1b3a]">${o[2]}</h3><p class="mt-2 text-sm leading-relaxed text-black/70">${o[3]}</p></div><div class="flex items-end justify-between border-t border-black/10 pt-5"><p class="text-4xl font-bold text-[#0b1b3a]">${o[4]}</p><p class="text-xs font-medium text-black/60">${o[5]}</p></div></div>`);
@@ -392,7 +399,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="grid gap-5 sm:grid-cols-2">${inp(fields[0])}${inp(fields[1])}</div>
     <div class="grid gap-5 sm:grid-cols-2">${inp(fields[2])}
       <div><label for="division" class="block text-xs font-bold text-[#0b1b3a]">Business Division</label><div class="relative mt-2">${ico('briefcase')}
-        <select id="division" name="division" class="${fcls} appearance-none pr-10"><option value="construction">Construction &amp; EPC</option><option value="hospital">Hospital &amp; Pharmacy</option><option value="trading">Metal Scrap &amp; Industrial Trading</option><option value="marketing">Performance Digital Marketing</option><option value="organic">Organic Waste Management</option></select>
+        <select id="division" name="division" class="${fcls} appearance-none pr-10"><option value="construction">Construction &amp; EPC</option><option value="hospital">Hospital &amp; Pharmacy</option><option value="trading">Metal Scrap &amp; Industrial Trading</option><option value="cnc">CNC Cutting Tools</option><option value="marketing">Performance Digital Marketing</option><option value="organic">Organic Waste Management</option></select>
         <i data-lucide="chevron-down" class="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-black/50"></i></div></div></div>
     <div><label for="project-scope" class="block text-xs font-bold text-[#0b1b3a]">Project Scope or Requirement</label><div class="relative mt-2">${ico('message-square-text', 'top-3.5')}
       <textarea id="project-scope" name="project-scope" rows="4" required placeholder="Share tender volume, material requirements, hospital tie-up details, or campaign goals..." class="${fcls}"></textarea></div></div>
@@ -424,12 +431,12 @@ document.addEventListener('DOMContentLoaded', () => {
         });
       } else {
         const body = `Name: ${d['full-name']}\nCompany: ${d.company || '-'}\nEmail: ${d['work-email']}\nDivision: ${division}\n\n${d['project-scope']}`;
-        window.location.href = `mailto:uthiracorpvt@gmail.com?subject=${encodeURIComponent('Website enquiry: ' + division)}&body=${encodeURIComponent(body)}`;
+        window.location.href = `mailto:contact@uthiracorp.com?subject=${encodeURIComponent('Website enquiry: ' + division)}&body=${encodeURIComponent(body)}`;
       }
       inquiry.innerHTML = `<div class="py-8 text-center" role="status"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="check" class="h-7 w-7"></i></span><h4 class="mt-5 text-xl font-bold text-[#0b1b3a]">Thank you!</h4><p class="mx-auto mt-2 max-w-sm text-sm text-black/70">${FORM_ENDPOINT ? 'Your enquiry has been sent. We will reply within one working day.' : 'Your email app should open with the enquiry ready. Press send there to complete it.'}</p></div>`;
       if (window.lucide) lucide.createIcons();
     } catch (err) {
-      if (!err.shownInPopup) alert('Sorry, something went wrong. Please call +91 99163 04010 or email uthiracorpvt@gmail.com.');
+      if (!err.shownInPopup) alert('Sorry, something went wrong. Please call +91 98451 92255 or email contact@uthiracorp.com.');
     }
   });
 

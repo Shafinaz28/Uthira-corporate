@@ -4,51 +4,63 @@
    `img` is a file in ./assets/. */
 window.UTHIRA_BLOG = [
   {
-    slug: 'pre-engineered-steel-industrial-projects',
-    category: 'Construction',
-    date: '2026-12-08',
-    readTime: 5,
-    img: 'civilconstruction.png',
-    title: 'Why pre-engineered steel is winning industrial projects',
-    excerpt: 'Faster timelines, lower cost and flexible expansion for modern factories.',
+    slug: 'medical-emergency-first-hour-guide',
+    category: 'Healthcare',
+    date: '2026-12-18',
+    readTime: 4,
+    img: 'bloghospimg.png',
+    title: 'The first hour of a medical emergency: what to do and what to expect',
+    excerpt: 'Simple steps that help patients get faster, safer care when every minute counts.',
     body: `
-      <p>For factories, warehouses and workshops, pre-engineered steel buildings (PEB) have become the first choice for owners who need space quickly without compromising on strength. Instead of fabricating every member on site, the main frames, purlins and sheeting are designed and cut in a factory, then bolted together on a prepared foundation.</p>
-      <h2>Faster to build</h2>
-      <p>Because fabrication happens in parallel with foundation work, a PEB structure can be ready weeks or even months sooner than a conventional RCC building of the same size. For a business waiting to start production, that time saved is revenue earned.</p>
-      <h2>Lower overall cost</h2>
+      <p>In a serious accident, heart attack or stroke, the care a patient receives in the first hour often shapes how well they recover. Doctors call it the "golden hour". Families and colleagues cannot replace a medical team, but a few calm, simple steps can help the patient reach the right care sooner.</p>
+      <h2>Recognise the warning signs</h2>
       <ul>
-        <li>Members are designed to carry only the load they need, so less steel is used.</li>
-        <li>Lighter structures need smaller foundations.</li>
-        <li>Shorter schedules reduce labour and site overheads.</li>
+        <li>Chest pain or pressure, especially with sweating or breathlessness</li>
+        <li>Sudden weakness on one side of the face or body, slurred speech or confusion</li>
+        <li>Severe bleeding, a head injury, or a fall from height</li>
+        <li>Difficulty breathing, or a person who cannot be woken</li>
       </ul>
-      <h2>Easy to expand</h2>
-      <p>A PEB can be extended later by adding bays at the ends, so a factory can grow with demand without tearing down what already works. Large clear spans also leave the floor free for machinery and material movement.</p>
-      <h2>Getting it right</h2>
-      <p>The benefits depend on good design and careful erection: correct wind and crane loads, a level foundation with accurate anchor bolts, and proper roof drainage. Our team handles the design, fabrication coordination and erection as one turnkey package, so you have a single point of contact from survey to handover.</p>
+      <p>If you see any of these, treat it as an emergency. Do not wait to see if the symptoms pass.</p>
+      <h2>Before you reach the hospital</h2>
+      <p>Call an ambulance or the hospital's emergency number first. Keep the patient still and comfortable, and do not give food or water. If there is bleeding, press firmly on the wound with a clean cloth. Note the time the symptoms started; doctors will ask, and for strokes it decides which treatments are possible.</p>
+      <h2>What to carry</h2>
+      <ul>
+        <li>A list of current medicines and known allergies</li>
+        <li>Recent reports or prescriptions, if they are at hand</li>
+        <li>An ID and any health insurance or corporate tie-up card</li>
+        <li>A phone number for a family member</li>
+      </ul>
+      <h2>What happens in the emergency room</h2>
+      <p>On arrival, the team first checks breathing, pulse, blood pressure and consciousness, and decides how urgently the patient needs treatment. This is called triage, so the most critical patients are seen first. Tests such as an ECG, blood work or a scan follow quickly, and specialists are called in as needed. A clear history from the person who came with the patient saves valuable time.</p>
+      <h2>Plan ahead</h2>
+      <p>Know where your nearest 24/7 emergency hospital is and save its number on your phone today. For employers, a tie-up with a hospital that offers round-the-clock emergency and trauma care, with a clear ambulance and referral process, means workers get help without delay. Our hospital's emergency department is open 24 hours a day, every day of the year.</p>
     `
   },
   {
-    slug: 'occupational-health-programs-for-employers',
-    category: 'Healthcare',
-    date: '2026-11-10',
-    readTime: 4,
-    img: 'hospital.png',
-    title: 'Occupational health programs every employer should run',
-    excerpt: 'How cashless tie-ups keep teams healthy and projects on schedule.',
+    slug: 'rebar-checks-before-concrete-pour',
+    category: 'Construction',
+    date: '2026-12-18',
+    readTime: 5,
+    img: 'blogim.png',
+    title: 'Getting reinforcement right before the concrete pour',
+    excerpt: 'The steel checks that decide how strong and long-lasting an RCC building will be.',
     body: `
-      <p>Healthy teams work safely and stay on schedule. For factories, construction sites and large offices, a structured occupational health program is one of the simplest ways to reduce absenteeism and accidents.</p>
-      <h2>Pre-employment and periodic check-ups</h2>
-      <p>Baseline health checks when workers join, followed by periodic reviews, help catch problems early, especially for roles with noise, dust or chemical exposure.</p>
-      <h2>Emergency readiness</h2>
-      <p>A tie-up with a nearby hospital that offers 24/7 emergency and trauma care means injured workers get treatment without delay. Cashless arrangements remove paperwork at the worst possible moment.</p>
-      <h2>What a good program includes</h2>
+      <p>Once concrete is poured, the steel inside it can no longer be seen, adjusted or corrected. That is why the hours spent tying and checking reinforcement on site matter so much. In a reinforced cement concrete (RCC) building, the concrete carries compression while the steel bars carry tension; if the steel is in the wrong place, the structure cannot perform as it was designed.</p>
+      <h2>Follow the drawings, bar by bar</h2>
+      <p>Every slab, beam and column has a bar bending schedule that sets the diameter, spacing, length and shape of each bar. Site teams should check the steel against these structural drawings before the pour, not after. Common mistakes include wider spacing than specified, missing extra bars at supports, and stirrups placed too far apart near beam-column joints, where forces are highest.</p>
+      <h2>Protect the cover</h2>
+      <p>Concrete cover is the layer of concrete between the steel and the outside surface. It protects the bars from moisture and rust, and from fire. Cover blocks of the right thickness should be fixed under slab bars and on the sides of beam and column cages, so the steel does not sink or shift while concrete is placed and vibrated.</p>
+      <h2>Laps, anchorage and joints</h2>
       <ul>
-        <li>Annual health camps on site</li>
-        <li>First-aid training for supervisors</li>
-        <li>Clear referral and ambulance process</li>
-        <li>Health records kept confidential and up to date</li>
+        <li>Lap bars by the length the design specifies and stagger laps so they do not all fall at one section.</li>
+        <li>Give bars the required anchorage length into supporting beams and columns.</li>
+        <li>Keep column starter bars straight and correctly positioned for the next floor.</li>
+        <li>Tie every crossing firmly so the mesh holds its shape when workers walk on it.</li>
       </ul>
-      <p>Our hospital team works with employers to set up programs that fit their workforce size, shift patterns and risks.</p>
+      <h2>Clean, sound steel</h2>
+      <p>Use bars of the grade specified, stored off the ground and kept free of loose rust, oil, mud and cement slurry, all of which weaken the bond between steel and concrete. Bent or damaged bars should be replaced rather than straightened on site.</p>
+      <h2>Inspect before you pour</h2>
+      <p>A short pre-pour inspection by the site engineer, with a simple checklist covering spacing, cover, laps, openings and embedded conduits, catches most problems while they are still easy to fix. Our construction teams make this a hold point on every slab, so concrete is only ordered once the reinforcement has been checked and signed off.</p>
     `
   },
   {
@@ -56,7 +68,7 @@ window.UTHIRA_BLOG = [
     category: 'Trading',
     date: '2026-10-28',
     readTime: 3,
-    img: 'metalscrap.png',
+    img: 'blogindustrial.png',
     title: 'A buyer\'s checklist for industrial metals and steel',
     excerpt: 'Five things to confirm before you place a bulk order for metals or structural steel.',
     body: `
@@ -78,7 +90,7 @@ window.UTHIRA_BLOG = [
     category: 'Digital Marketing',
     date: '2026-10-14',
     readTime: 5,
-    img: 'digitalmarketing.png',
+    img: 'digiblog.jpg',
     title: 'How B2B brands can turn digital marketing into qualified leads',
     excerpt: 'A practical guide to SEO, paid media, and LinkedIn campaigns that drive measurable growth.',
     body: `

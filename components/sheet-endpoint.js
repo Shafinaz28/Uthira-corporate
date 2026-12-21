@@ -57,7 +57,7 @@ window.sendToSheet = async (form, fields) => {
         ...SWAL_THEME,
         icon: 'error',
         title: 'Could not submit',
-        html: 'Something went wrong. Please try again, or call <a href="tel:+919916304010" style="color:#F5232D;font-weight:600">+91 99163 04010</a>.',
+        html: 'Something went wrong. Please try again, or call <a href="tel:+919845192255" style="color:#F5232D;font-weight:600">+91 98451 92255</a>.',
         confirmButtonText: 'Try again'
       });
     }

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CNC Cutting Tools &mdash; Uthira Corp Private Limited</title>
+<meta name="description" content="Uthira CNC Tools: carbide end mills, drills, turning inserts, taps, reamers and tool holders for CNC machining. Supply to workshops and manufacturers across India." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+  colors: { navy: '#0b1b3a', brandred: '#F5232D' }
+} } };
+</script>
+<style>
+  h1,h2,h3,h4,h5,h6{text-transform:capitalize}
+  .card-hover{transition:box-shadow .3s,transform .3s}
+  .card-hover:hover{box-shadow:0 18px 36px rgba(11,27,58,.14);transform:translateY(-4px)}
+  .service-card .service-icon{transition:background-color .3s,color .3s}
+  .service-card:hover .service-icon{background-color:#F5232D;color:#fff}
+  /* Corner-shape cards (same design as the Home page "Why choose us" cards, in navy blue).
+     From Uiverse.io by eslam-hany - https://uiverse.io/eslam-hany/nasty-zebra-54
+     MIT License, Copyright (c) eslam-hany (Eslam Hany)
+     Navy corner shapes grow to fill the card on hover (large screens); text turns white. */
+  .corner-card{position:relative;isolation:isolate;overflow:hidden}
+  .corner-card::before,.corner-card::after{position:absolute;content:"";width:20%;height:20%;z-index:-1;background-color:rgba(11,27,58,.08);transition:all .5s}
+  .corner-card::before{top:0;right:0;border-radius:0 1rem 0 100%}
+  .corner-card::after{bottom:0;left:0;border-radius:0 100% 0 1rem}
+  .corner-card h3,.corner-card p,.corner-card li,.corner-card ul,.corner-card .card-num{transition:color .3s,border-color .3s}
+  @media (min-width:1024px) and (hover:hover){
+    .corner-card:hover::before,.corner-card:hover::after{width:100%;height:100%;border-radius:1rem;background-color:#0b1b3a}
+    .corner-card:hover h3,.corner-card:hover p,.corner-card:hover li{color:#fff}
+    .corner-card:hover ul{border-color:rgba(255,255,255,.2)}
+    .corner-card:hover .card-num{color:rgba(255,255,255,.5)}
+    .corner-card:hover .service-icon{background-color:#fff;color:#0b1b3a}
+  }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="./components/buttons.css" />
+</head>
+
+<body class="bg-white font-sans text-black antialiased selection:bg-[#F5232D] selection:text-white">
+<script src="./components/preloader.js"></script>
+<script src="./components/header.js"></script>
+
+<main id="cnc-top">
+
+  <!-- HERO (information left, photo right; change the image in the <img> below) -->
+  <section class="relative isolate overflow-hidden bg-white py-16 text-[#0b1b3a] lg:py-20">
+    <div class="absolute -right-24 top-10 -z-10 h-80 w-80 rounded-full bg-[#F5232D]/10 blur-3xl" aria-hidden="true"></div>
+    <div class="absolute -left-24 bottom-0 -z-10 h-72 w-72 rounded-full bg-[#0b1b3a]/5 blur-3xl" aria-hidden="true"></div>
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center lg:mx-0 lg:text-left">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Uthira CNC Tools</p>
+        <h1 class="mt-4 text-4xl font-bold leading-tight sm:text-5xl">CNC cutting tools</h1>
+        <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-black/70 lg:mx-0">End mills, drills, turning inserts, taps, and tool holders for CNC machining centres and lathes, supplied to workshops and manufacturers across India.</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-2 lg:justify-start">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold shadow-sm ring-1 ring-black/10"><i data-lucide="drill" class="h-4 w-4 text-[#F5232D]"></i>Carbide &amp; HSS Tools</span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold shadow-sm ring-1 ring-black/10"><i data-lucide="ruler" class="h-4 w-4 text-[#F5232D]"></i>Standard &amp; Custom Sizes</span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold shadow-sm ring-1 ring-black/10"><i data-lucide="truck" class="h-4 w-4 text-[#F5232D]"></i>Pan-India Delivery</span>
+        </div>
+        <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
+          <a href="quote.html?division=cnc" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Request Tool Quote</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="#products" class="ux-stripe-btn"><span>View Our Tools</span></a>
+        </div>
+      </div>
+      <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
+        <div class="absolute -bottom-4 -right-4 -z-10 h-full w-full rounded-3xl bg-[#F5232D]/15" aria-hidden="true"></div>
+        <img src="./assets/cnc-hero.png" alt="CNC turning tool holders with carbide inserts" class="aspect-[4/3] w-full rounded-3xl bg-white object-contain p-4 shadow-xl ring-1 ring-black/5" />
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS (navy strip) -->
+  <section class="bg-[#0b1b3a]">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <dl id="stats" class="grid grid-cols-2 divide-white/15 py-8 text-center lg:grid-cols-4 lg:divide-x"></dl>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="scroll-mt-24 bg-[#fffafa] py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Products</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight text-[#0b1b3a] sm:text-4xl">Tools We Sell</h2>
+        <p class="mt-5 text-base leading-relaxed text-black/70">Cutting tools for milling, drilling, turning, and threading, in single pieces or bulk quantities for production lines.</p>
+      </div>
+      <div id="product-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <!-- WHY BUY FROM US -->
+  <section id="services" class="scroll-mt-24 bg-white py-12 lg:py-16">
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+      <div class="reveal">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Why Buy From Us</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight text-[#0b1b3a] sm:text-4xl">The Right Tool for Every Job</h2>
+        <p class="mt-5 text-base leading-relaxed text-black/75">Tell us the material you cut, your machine, and the operation. We recommend the right tool grade, coating, and size, and deliver it to your workshop so your machines keep running.</p>
+        <ul id="service-points" class="mt-6 grid gap-3 sm:grid-cols-2"></ul>
+        <div class="mt-8">
+          <a href="quote.html?division=cnc" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Request Tool Catalog</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+        </div>
+      </div>
+      <div class="reveal relative isolate overflow-hidden rounded-3xl bg-[#0b1b3a] p-8 text-white sm:p-10">
+        <div class="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-[#F5232D]/25 blur-3xl"></div>
+        <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#F5232D]/15 text-[#F5232D]"><i data-lucide="file-search" class="h-7 w-7"></i></span>
+        <h3 class="mt-6 text-2xl font-bold">Not Sure Which Tool You Need?</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/75">Send us your part drawing or the tool you use today. We will suggest the right tool and send you a price.</p>
+        <ol id="help-steps" class="mt-6 space-y-4"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="bg-[#0b1b3a] py-12 text-white lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">How We Work</p>
+        <h2 class="mt-4 text-3xl font-bold leading-tight sm:text-4xl">From Enquiry to Delivery</h2>
+      </div>
+      <ol id="process-steps" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></ol>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-white py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal relative isolate overflow-hidden rounded-3xl bg-[#0b1b3a] px-6 py-12 text-center text-white sm:px-12 lg:py-16">
+        <div class="absolute -right-16 -top-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/25 blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-16 -z-10 h-64 w-64 rounded-full bg-[#F5232D]/15 blur-3xl"></div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F5232D]">Order Tools</p>
+        <h2 class="mx-auto mt-4 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Need CNC cutting tools?</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80">Share the tool type, size, and quantity. Our team will reply with a quote within one working day.</p>
+        <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="quote.html?division=cnc" class="ux-arrow-btn"><svg viewBox="0 0 24 24" class="ux-arr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg><span class="ux-text">Request Tool Quote</span><span class="ux-circle"></span><svg viewBox="0 0 24 24" class="ux-arr-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a>
+          <a href="tel:+919845192255" class="ux-stripe-btn ux-stripe-btn--dark"><span><i data-lucide="phone-call" class="h-4 w-4"></i>+91 98451 92255</span></a>
+        </div>
+        <p class="mt-6 flex items-center justify-center gap-2 text-xs text-white/60"><i data-lucide="mail" class="h-3.5 w-3.5 text-[#F5232D]"></i>contact@uthiracorp.com &bull; Mon&ndash;Sat, 09:00&ndash;18:30 IST</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="./components/footer.js"></script>
+<script src="./components/text-zoom.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  /* ---------- DATA: edit numbers, products and steps here ---------- */
+  const stats = [
+    ['Carbide', '&amp; HSS Tools'],
+    ['Bulk', '&amp; Repeat Orders'],
+    ['Expert', 'Tool Selection'],
+    ['Pan-India', 'Delivery']
+  ];
+  const products = [
+    { icon: 'drill', title: 'End Mills',
+      desc: 'Solid carbide and HSS end mills for slotting, profiling, and finishing on steel, stainless steel, aluminium, and cast iron.',
+      points: ['Flat, ball nose &amp; corner radius', '2, 3 &amp; 4 flute options', 'Coated &amp; uncoated grades'] },
+    { icon: 'pen-tool', title: 'Drills',
+      desc: 'Carbide and HSS drills for accurate, clean holes in production and general machining.',
+      points: ['Solid carbide &amp; HSS drills', 'Spot &amp; centre drills', 'Coolant-through options'] },
+    { icon: 'diamond', title: 'Turning Inserts',
+      desc: 'Carbide inserts for CNC lathes, for roughing, finishing, grooving, and parting operations.',
+      points: ['Turning, grooving &amp; parting', 'Grades for steel, stainless &amp; cast iron', 'Matching tool holders'] },
+    { icon: 'cog', title: 'Milling Inserts &amp; Cutters',
+      desc: 'Face mills, shoulder mills, and indexable inserts for fast metal removal on machining centres.',
+      points: ['Face &amp; shoulder mill cutters', 'Indexable milling inserts', 'Wide range of insert shapes'] },
+    { icon: 'bolt', title: 'Taps &amp; Threading Tools',
+      desc: 'Taps, thread mills, and threading inserts for metric and inch threads.',
+      points: ['Spiral point &amp; spiral flute taps', 'Thread mills', 'Threading inserts'] },
+    { icon: 'wrench', title: 'Reamers &amp; Tool Holders',
+      desc: 'Reamers for precise hole finishing, plus collets, chucks, and tool holders for your machines.',
+      points: ['Machine reamers', 'Collets &amp; collet chucks', 'BT, CAT &amp; HSK holders'] }
+  ];
+  const servicePoints = ['Help choosing the right grade &amp; coating', 'Standard &amp; custom tool sizes', 'Bulk and repeat orders for production', 'Delivery to your workshop'];
+  const helpSteps = [
+    ['Share Your Job', 'Tell us the material, machine, and operation, or send a drawing.'],
+    ['Tool Suggestion', 'We suggest the tool type, grade, coating, and size.'],
+    ['Clear Quote', 'You get a price and delivery time for the quantity you need.'],
+    ['Supply', 'Tools are packed and delivered to your workshop.']
+  ];
+  const steps = [
+    ['message-square', 'Enquiry', 'Share the tool type, size, material to cut, and quantity.'],
+    ['file-text', 'Quote', 'You receive a clear price and delivery time.'],
+    ['file-check-2', 'Order Confirmation', 'Tool details, quantity, and payment terms confirmed in writing.'],
+    ['truck', 'Dispatch &amp; Delivery', 'Tools are checked, packed, and delivered on schedule.']
+  ];
+
+  /* ---------- RENDER ---------- */
+  const check = '<i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-[#F5232D]"></i>';
+
+  document.getElementById('stats').innerHTML = stats.map(([n, label]) => `
+    <div class="flex flex-col-reverse px-4 py-4">
+      <dt class="mt-1 text-xs font-semibold uppercase tracking-widest text-white/70">${label}</dt>
+      <dd class="text-3xl font-bold tabular-nums text-[#F5232D] sm:text-4xl">${n}</dd>
+    </div>`).join('');
+
+  document.getElementById('product-grid').innerHTML = products.map((d, i) => `
+    <article class="reveal service-card corner-card card-hover flex h-full flex-col rounded-2xl border border-[#0b1b3a]/25 bg-white p-7 shadow-sm">
+      <div class="flex items-center justify-between">
+        <span class="service-icon flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/10 text-[#F5232D]"><i data-lucide="${d.icon}" class="h-6 w-6"></i></span>
+        <span class="card-num text-sm font-semibold tabular-nums text-black/30">${String(i + 1).padStart(2, '0')}</span>
+      </div>
+      <h3 class="mt-6 text-xl font-semibold leading-snug text-[#0b1b3a]">${d.title}</h3>
+      <p class="mt-3 text-sm leading-relaxed text-black/70">${d.desc}</p>
+      <ul class="mt-5 space-y-2.5 border-t border-black/10 pt-5">${d.points.map((p) => `<li class="flex items-start gap-2.5 text-sm font-medium text-[#0b1b3a]">${check}<span>${p}</span></li>`).join('')}</ul>
+    </article>`).join('');
+
+  document.getElementById('service-points').innerHTML = servicePoints.map((p) => `
+    <li class="flex items-start gap-2.5 text-sm font-medium text-[#0b1b3a]">${check}<span>${p}</span></li>`).join('');
+
+  document.getElementById('help-steps').innerHTML = helpSteps.map(([title, text], i) => `
+    <li class="flex gap-4">
+      <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#F5232D] text-sm font-bold tabular-nums">${i + 1}</span>
+      <div><p class="font-semibold">${title}</p><p class="mt-0.5 text-sm leading-relaxed text-white/75">${text}</p></div>
+    </li>`).join('');
+
+  document.getElementById('process-steps').innerHTML = steps.map(([icon, title, text], i) => `
+    <li class="reveal card-hover rounded-2xl border border-white/15 bg-white/[0.04] p-7">
+      <div class="flex items-center justify-between">
+        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#F5232D]/15 text-[#F5232D]"><i data-lucide="${icon}" class="h-6 w-6"></i></span>
+        <span class="text-sm font-semibold tabular-nums text-white/40">Step ${i + 1}</span>
+      </div>
+      <h3 class="mt-6 text-lg font-semibold">${title}</h3>
+      <p class="mt-2 text-sm leading-relaxed text-white/75">${text}</p>
+    </li>`).join('');
+
+  if (window.lucide) lucide.createIcons();
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!window.gsap || !window.ScrollTrigger || reduce) return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Staggered reveal for each row of cards
+  gsap.set('.reveal', { autoAlpha: 0 });
+  ScrollTrigger.batch('.reveal', {
+    start: 'top 90%', once: true,
+    onEnter: (els) => gsap.fromTo(els, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.12, ease: 'power2.out' })
+  });
+});
+</script>
+</body>
+</html>

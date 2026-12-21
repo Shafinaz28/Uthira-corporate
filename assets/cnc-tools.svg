@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="CNC cutting tools: end mills, drill and carbide inserts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1b3a"/>
+      <stop offset="1" stop-color="#16305f"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7d8796"/>
+      <stop offset=".35" stop-color="#e9edf2"/>
+      <stop offset=".6" stop-color="#b9c1cc"/>
+      <stop offset="1" stop-color="#5f6a7a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a22"/>
+      <stop offset=".4" stop-color="#f3d27a"/>
+      <stop offset="1" stop-color="#8a6a22"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+    <radialGradient id="glow" cx=".75" cy=".2" r=".6">
+      <stop offset="0" stop-color="#F5232D" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#F5232D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+
+  <!-- End mill 1 -->
+  <g transform="translate(250 110) rotate(12)">
+    <rect x="-38" y="0" width="76" height="260" rx="6" fill="url(#steel)"/>
+    <rect x="-38" y="260" width="76" height="300" fill="url(#steel)"/>
+    <g stroke="#3b4656" stroke-width="10" stroke-linecap="round" opacity=".75">
+      <path d="M-38 290 L38 340"/><path d="M-38 350 L38 400"/><path d="M-38 410 L38 460"/><path d="M-38 470 L38 520"/>
+    </g>
+    <path d="M-38 560 L38 560 L30 585 L-30 585 Z" fill="#5f6a7a"/>
+  </g>
+
+  <!-- Drill (gold coated) -->
+  <g transform="translate(470 80) rotate(4)">
+    <rect x="-26" y="0" width="52" height="220" rx="5" fill="url(#steel)"/>
+    <rect x="-26" y="220" width="52" height="360" fill="url(#gold)"/>
+    <g stroke="#6b4f14" stroke-width="9" stroke-linecap="round" opacity=".8">
+      <path d="M-26 245 L26 285"/><path d="M-26 300 L26 340"/><path d="M-26 355 L26 395"/><path d="M-26 410 L26 450"/><path d="M-26 465 L26 505"/><path d="M-26 520 L26 560"/>
+    </g>
+    <path d="M-26 580 L26 580 L0 630 Z" fill="#c9a446"/>
+  </g>
+
+  <!-- End mill 2 (ball nose) -->
+  <g transform="translate(660 120) rotate(-6)">
+    <rect x="-32" y="0" width="64" height="240" rx="6" fill="url(#steel)"/>
+    <rect x="-32" y="240" width="64" height="260" fill="url(#steel)"/>
+    <g stroke="#3b4656" stroke-width="9" stroke-linecap="round" opacity=".75">
+      <path d="M-32 270 L32 315"/><path d="M-32 330 L32 375"/><path d="M-32 390 L32 435"/><path d="M-32 450 L32 495"/>
+    </g>
+    <path d="M-32 500 A32 32 0 0 0 32 500 Z" fill="#9aa3b0"/>
+  </g>
+
+  <!-- Carbide inserts -->
+  <g transform="translate(920 330)">
+    <g transform="rotate(15)">
+      <path d="M-80 -80 H80 V80 H-80 Z" fill="#2a2f38" stroke="#F5232D" stroke-width="5"/>
+      <circle r="24" fill="#0b1b3a" stroke="#9aa3b0" stroke-width="5"/>
+    </g>
+    <g transform="translate(40 230) rotate(-10)">
+      <path d="M0 -90 L78 45 L-78 45 Z" fill="#2a2f38" stroke="#F5232D" stroke-width="5"/>
+      <circle r="18" cy="5" fill="#0b1b3a" stroke="#9aa3b0" stroke-width="5"/>
+    </g>
+    <g transform="translate(-130 230) rotate(30)">
+      <path d="M0 -70 L60 0 L0 70 L-60 0 Z" fill="#2a2f38" stroke="#F5232D" stroke-width="5"/>
+      <circle r="16" fill="#0b1b3a" stroke="#9aa3b0" stroke-width="5"/>
+    </g>
+  </g>
+
+  <!-- Sparks -->
+  <g stroke="#F5232D" stroke-width="4" stroke-linecap="round" opacity=".9">
+    <path d="M140 700 l40 -30"/><path d="M190 720 l55 -10"/><path d="M160 740 l30 20"/>
+    <path d="M1060 120 l30 -30"/><path d="M1080 150 l45 0"/>
+  </g>
+</svg>

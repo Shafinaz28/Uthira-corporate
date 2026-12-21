@@ -153,6 +153,14 @@ button.ux-send-btn,
    Markup: <a class="ux-stripe-btn"><span>Label</span></a>
    Add "ux-stripe-btn--dark" when it sits on a navy background.
 ------------------------------------------------------------------ */
+/* Two buttons side by side on phones (left / right) */
+@media (max-width: 639px) {
+  .ux-btn-pair { display: flex; flex-wrap: nowrap; gap: 0.75rem; }
+  .ux-btn-pair > a { flex: 1 1 0; min-width: 0; white-space: nowrap; font-size: 0.8rem; }
+  .ux-btn-pair > .ux-arrow-btn { padding: 14px 2.25rem 14px 0.75rem; }
+  .ux-btn-pair > .ux-stripe-btn { padding: 1rem 0.75rem; }
+}
+
 .ux-stripe-btn {
   --ux-bg: #0b1b3a;      /* resting fill */
   --ux-ring: #0b1b3a;    /* 2px border */

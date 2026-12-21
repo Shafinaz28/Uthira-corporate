@@ -14,6 +14,7 @@
       { href: 'construction.html', icon: 'hard-hat', title: 'Construction', desc: 'Civil, commercial, industrial & water plants' },
       { href: 'hospital.html', icon: 'heart-pulse', title: 'Hospital', desc: '250-bed multi-specialty hospital, 24/7 care' },
       { href: 'trading.html', icon: 'boxes', title: 'Industrial Trading', desc: 'Metal scrap, steel & commodity supply' },
+      { href: 'cnc-tools.html', icon: 'drill', title: 'CNC Cutting Tools', desc: 'End mills, drills, inserts & tool holders' },
       { href: 'digital-marketing.html', icon: 'trending-up', title: 'Digital Marketing', desc: 'SEO, websites, apps & automation' },
       { href: 'organic-waste.html', icon: 'recycle', title: 'Organic Waste Management', desc: 'Gaia 800 bulk compost kit, smell-free' }
     ],
@@ -85,7 +86,7 @@
     <nav id="site-nav" class="sticky top-0 z-50 border-b border-white/10 bg-[#0b1b3a] shadow-md">
       <div class="nav-inner mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <a href="index.html" class="nav-in flex items-center" style="--d:0ms">
-          <img src="./assets/logo.png" alt="Uthira Corp Logo" class="nav-logo h-16 w-auto object-contain md:h-20" />
+          <img src="./assets/logo.png" alt="Uthira Corp Logo" class="nav-logo h-20 w-auto object-contain md:h-24" />
         </a>
         <ul class="hidden items-center gap-8 md:flex">
           ${desktopLinks}
@@ -107,7 +108,7 @@
       <div id="mobile-menu" class="md:hidden" style="position:fixed;inset:0;z-index:60;height:100vh;height:100dvh;overflow-y:auto;transform:translateX(100%);display:none;background:#0b1b3a" aria-hidden="true" inert>
         <div class="flex items-center justify-between border-b border-white/10 px-4 py-4 sm:px-6">
           <a href="index.html" class="flex items-center">
-            <img src="./assets/logo.png" alt="Uthira Corp Logo" class="h-16 w-auto object-contain md:h-20" />
+            <img src="./assets/logo.png" alt="Uthira Corp Logo" class="h-20 w-auto object-contain md:h-24" />
           </a>
           <button id="menu-close-btn" type="button" class="rounded-lg p-2 text-white transition hover:bg-white/10" aria-label="Close menu">
             <i data-lucide="x" class="h-6 w-6"></i>
