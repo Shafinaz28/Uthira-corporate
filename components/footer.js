@@ -86,7 +86,7 @@
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="phone-call" class="h-4 w-4"></i></span>
-                <span class="flex flex-col gap-1 pt-1.5"><a href="tel:+919845192255" class="transition hover:text-white">+91 98451 92255</a><a href="tel:+919916304010" class="transition hover:text-white">+91 99163 04010</a><a href="tel:+919590902999" class="transition hover:text-white">+91 95909 02999</a></span>
+                <span class="flex flex-col gap-1 pt-1.5"><a href="tel:+919845192255" class="transition hover:text-white">+91 98451 92255</a><a href="tel:+919590902999" class="transition hover:text-white">+91 95909 02999</a></span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="${tile}"><i data-lucide="mail" class="h-4 w-4"></i></span>
@@ -111,7 +111,7 @@
       </div>
     </footer>
 
-    <a href="https://wa.me/919845192255?text=Hello%20Uthira%20Corp%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+    <a href="https://wa.me/919150753232?text=Hello%20Uthira%20Corp%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
        target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"
        class="group fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/25 transition duration-200 hover:scale-110 hover:bg-[#1ebe5a] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40 md:bottom-6 md:right-6">
       <span class="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366] opacity-30"></span>
