@@ -112,7 +112,7 @@
     </footer>
 
     <a href="tel:+919150753232" aria-label="Call Uthira Corp" title="Call us: +91 91507 53232"
-       class="fixed bottom-[5.5rem] right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#F5232D] text-white shadow-lg shadow-black/25 transition duration-200 hover:scale-110 hover:bg-[#d81b24] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#F5232D]/40 md:bottom-[6rem] md:right-6">
+       class="fixed bottom-[5.5rem] right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#34C759] text-white shadow-lg shadow-black/25 transition duration-200 hover:scale-110 hover:bg-[#2DB04F] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#34C759]/40 md:bottom-[6rem] md:right-6">
       <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
       </svg>
